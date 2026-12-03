@@ -149,6 +149,21 @@ LiuXivでは人間による検証の有無が表示されている. 人間がま
 
 このページは今野さんのページを見て書くことを決意した. めちゃくちゃ良いことが書いてある. いやー私も今野さんみたいな良い文章を書きたかったが, 文章を書くのが苦手なんで漫画にした. 描いた後, 「それでいいのか？」と思った. [今野北斗さんの「AIについての追記」](https://www.ms.u-tokyo.ac.jp/~konno/grad_ai.html)
 
+## その他お役立ちサイト
+
+### SnapJudge
+AI論文か否かを確かめるサイト, [SnapJudge](https://nlplab.cs.duke.edu/snapjudge/). 
+どうもAIまるまる書かせた論文が判別できるらしく, 文法修正や英語構成にAIを用いた場合はAI論文と判別されない傾向にある. 
+
+### HEXAGON
+AIの論文を[HEXAGON](https://hexagonmath.org)に投稿することができる. 
+
+### Axiom
+Stacks Projectのlean化が
+[Axiom](https://stacks.axiommath.ai/?fbclid=IwdGRleAVYpT5leHRuA2FlbQIxMQBwZG9mBWZkaWQWURleCHDxDy7vqKwrluyxfqO7UBHTYnNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR-RGTcedHbv4T1YeSXypLlQ08se82DZ-s75g7tim85QZyV68Vu3QD6d0oeEGg_aem_wsKWn127inozqMmEpUBnag)でされているらしい. 
+これは代数幾何学勢にはアツい. 
+
+
 ## 結局, 岩井の立場は？
 
 2026年11月時点ではAI擁護派でvibe mathematicianであると言ってよい.
