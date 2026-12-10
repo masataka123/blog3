@@ -54,7 +54,7 @@ layout: default
 - 部屋番号: 大阪大学 豊中キャンパス 理学部本館 B-401
 - 身分: 准教授
 
-![](https://masataka123.github.io/blog3/picture/6.jpg )
+![](https://masataka123.github.io/blog3/picture/7.jpeg)
 
 
 ## **事務関連情報**
