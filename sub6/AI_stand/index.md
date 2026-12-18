@@ -181,7 +181,7 @@ Stacks Projectのlean化が
 これは代数幾何学勢にはアツい. 
 
 ### ANNS Lean
-筑波大学の小池貴之さんが複素解析に関する定理をLEAN化してくれた. Githubリンクはこちら
+筑波大学の小池貴之さんが複素解析に関する定理をLEAN化してくれた. 岡Cartan の定理 A・B, 岡の三つの連接性定理, Grauert の連接性定理を Lean 4 で使えるとのこと. Githubリンクはこちら
 [ANNS Lean](https://github.com/takayuki-koike-math/anns-lean)
 
 lean検索もつけたページもこちら. かなり嬉しい. 
