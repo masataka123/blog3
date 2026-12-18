@@ -180,6 +180,12 @@ Stacks Projectのlean化が
 [Axiom](https://stacks.axiommath.ai/?fbclid=IwdGRleAVYpT5leHRuA2FlbQIxMQBwZG9mBWZkaWQWURleCHDxDy7vqKwrluyxfqO7UBHTYnNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR-RGTcedHbv4T1YeSXypLlQ08se82DZ-s75g7tim85QZyV68Vu3QD6d0oeEGg_aem_wsKWn127inozqMmEpUBnag)でされているらしい. 
 これは代数幾何学勢にはアツい. 
 
+### ANNS Lean
+筑波大学の小池貴之さんが複素解析に関する定理をLEAN化してくれた. Githubリンクはこちら
+[ANNS Lean](https://github.com/takayuki-koike-math/anns-lean)
+
+lean検索もつけたページもこちら. かなり嬉しい. 
+[弱擬凸性と半正直線束の複素解析幾何](https://tkoike.com/lecture/komaba2026/?lang=ja#notes)
 
 ## 結局, 岩井の立場は？
 
