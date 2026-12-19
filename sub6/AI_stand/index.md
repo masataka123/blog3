@@ -43,7 +43,7 @@
 
 ### 漫画も描けた
 
-地味に嬉しい. 私は絵心がない. でもいつか絵を描きたいと思っていた. 今なら [OpenAI Math Digestの漫画版](https://masataka123.github.io/OpenAI-Math-Digest/comics/)など絵を描くのも割とうまくできる. [リーフェ](https://masataka123.github.io/OpenAI-Math-Digest/ja/character/) など9人のキャラやそのキャラが住む [フォリオ](https://masataka123.github.io/OpenAI-Math-Digest/ja/character/) という街も作った. 呑みながら設定を考えるのはなかなか楽しかった. アニメ化もしたい. 10月6日の[OpenAIのカタログ発表](https://openai.com/index/sharing-ai-progress-in-mathematics/)にOPを合わせた3分のアニメを作りたい. 
+地味に嬉しい. 私は絵心がない. でもいつか絵を描きたいと思っていた. 今なら [OpenAI Math Digestの漫画版](https://masataka123.github.io/OpenAI-Math-Digest/comics/)など絵を描くのも割とうまくできる. [リーフェ](https://masataka123.github.io/OpenAI-Math-Digest/ja/folio/#city) など9人のキャラやそのキャラが住む [フォリオ](https://masataka123.github.io/OpenAI-Math-Digest/ja/folio/#city) という街も作った. 呑みながら設定を考えるのはなかなか楽しかった. アニメ化もしたい. 10月6日の[OpenAIのカタログ発表](https://openai.com/index/sharing-ai-progress-in-mathematics/)にOPを合わせた3分のアニメを作りたい. 
 
 ## マイナス面は？
 
