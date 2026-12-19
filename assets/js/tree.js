@@ -185,18 +185,26 @@
     portraits.append(link);
   }
 
-  // 初回は一人と二人を半々で、交代時は重複なしで全場面を巡回する。
-  const solo = [], pair = [];
-  scenes.forEach(({speakers}, i) => (speakers.length === 1 ? solo : pair).push(i));
-  const order = [];
-  while (solo.length || pair.length) {
-    order.push(...solo.splice(0, 1), ...pair.splice(0, 2));
-  }
+  // 各場面を同じ確率で選ぶ。よく会う二人には Markdown で会話を多く用意する。
+  const pick = items => items[Math.floor(Math.random() * items.length)];
   const requested = new URLSearchParams(location.search).get('scene');
-  const count = Math.random() < .5 ? 1 : 2;
-  const choices = scenes.filter(({speakers}) => speakers.length === count);
-  let current = /^\d+$/.test(requested) && scenes[Number(requested)] ? Number(requested) :
-    scenes.indexOf(choices[Math.floor(Math.random() * choices.length)] || scenes[0]);
+  const all = scenes.map((_, i) => i);
+  let current = /^\d+$/.test(requested) && scenes[Number(requested)] ? Number(requested) : pick(all);
+  let remaining = new Set(all);
+  remaining.delete(current);
+
+  // 一巡するまでは重複させない。できるだけ顔ぶれと案内先を両方変える。
+  function nextScene() {
+    if (!remaining.size) remaining = new Set(all);
+    const previous = scenes[current];
+    const cast = previous.speakers.map(s => s.id);
+    const options = [...remaining].filter(i => i !== current);
+    const fresh = options.filter(i => scenes[i].speakers.every(s => !cast.includes(s.id)));
+    const different = fresh.filter(i => scenes[i].link.href !== previous.link.href);
+    const next = pick(different.length ? different : fresh.length ? fresh : options);
+    remaining.delete(next);
+    return next;
+  }
 
   function drawScene() {
     if (!scenes.length) return;
@@ -211,7 +219,7 @@
   }
 
   change.addEventListener('click', () => {
-    current = order[(order.indexOf(current) + 1) % order.length];
+    current = nextScene();
     drawScene();
     const {speakers, link} = scenes[current];
     announcement.textContent = speakers.map(s => s.name + '「' + s.lines.join('') + '」').join(' ') + ' ' + link.textContent;

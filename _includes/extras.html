@@ -30,7 +30,9 @@
         {% capture dialogue %}{% include dialogue.md %}{% endcapture %}
         {% assign pair = '### ' | append: name_left | append: ' × ' | append: name_right %}
         {% if dialogue contains pair %}
-          {% assign lines = dialogue | split: pair | last | split: '###' | first | split: '「' %}
+          {% comment %}同じ二人の会話が複数あれば、最初の場面を使う。{% endcomment %}
+          {% assign appearances = dialogue | split: pair %}
+          {% assign lines = appearances[1] | split: '###' | first | split: '「' %}
           <div class="guide-talk">
             {% for line in lines offset:1 limit:2 %}
               <span>{{ line | split: '」' | first | escape | replace: '/', '<br>' }}</span>
