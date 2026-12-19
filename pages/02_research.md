@@ -1,3 +1,9 @@
+---
+layout: default
+section: research
+permalink: /sub0/
+title: 研究内容
+---
 # **研究内容(簡易版)**
 
 岩井雅崇(いわいまさたか)と申します. 大阪大学理学研究科数学専攻の准教授です. [Link](http://www.math.sci.osaka-u.ac.jp/staff.html)

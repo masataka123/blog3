@@ -1,3 +1,9 @@
+---
+layout: default
+section: talks
+permalink: /sub3/
+title: 講演・集会
+---
 # **出張予定**
 - 2026年11月5日に名古屋大学幾何学セミナーで講演します. 
 - 2026年11月25日から27日に[第３２回複素幾何シンポジウム(金沢) 2026](https://u-lab.my-pharm.ac.jp/~noda/cnf/kanazawa32.html)に参加します. 

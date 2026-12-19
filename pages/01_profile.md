@@ -1,3 +1,9 @@
+---
+layout: default
+section: profile
+permalink: /sub1/
+title: プロフィール
+---
 
 # **プロフィール**
 

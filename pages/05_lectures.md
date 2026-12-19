@@ -1,3 +1,9 @@
+---
+layout: default
+section: lectures
+permalink: /sub4/
+title: 講義
+---
 
 # **講義履歴**
 

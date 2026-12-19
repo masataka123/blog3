@@ -1,0 +1,28 @@
+{% if page.section == 'publications' or page.section == 'puzzles' %}
+<script>
+// 分割前の見出しへのブックマークを引き継ぐ。既存の同名見出しは他ページに残す。
+(() => {
+  {% if page.section == 'publications' %}
+  const target = "../notes/";
+  const moved = ["ノート", "chatgptが書いたノート"];
+  {% else %}
+  const target = "../others/";
+  const moved = ["その他", "aiまとめ", "写真", "競技プログラミング", "プログラミング",
+                 "別表神社のマイマップ", "このホームページについて", "名言集", "年齢の求め方"];
+  {% endif %}
+  function followOldLink() {
+    let id;
+    try {
+      id = decodeURIComponent(location.hash.slice(1)).normalize("NFC").toLowerCase();
+    } catch {
+      return;
+    }
+    if (!moved.includes(id)) return;
+    const file = location.protocol === "file:" ? "index.html" : "";
+    location.replace(target + file + location.search + "#" + encodeURIComponent(id));
+  }
+  followOldLink();
+  window.addEventListener("hashchange", followOldLink);
+})();
+</script>
+{% endif %}

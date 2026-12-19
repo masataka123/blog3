@@ -1,97 +1,96 @@
 <!doctype html>
-<!---
-  this default.html is based on 
-    https://github.com/pages-themes/dinky--->
-
-<html lang="{{ site.lang | default: "en-US" }}">
-  <head>
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="chrome=1">
-    {% seo %}
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-    <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
-     <link type="text/css" rel="stylesheet" href="{{ '/assets/css/prmenu.css' | relative_url }}" />
-                                   
-    <style>
-  <style type="text/css">
-body,td,th {font-family:"ＭＳ Ｐ明朝", "細明朝体", "ヒラギノ明朝 Pro W3";font-size:18px;}
-    </style>
-    </head>
-  <body>
-    <!------------ メニューバー ------------->
-     <!--
-    <script src="{{ '/assets/js/jquery-3.2.1.min.js' | relative_url }}"></script>
-    <script src="{{ '/assets/js/jquery.prmenu.min.js' | relative_url }}"></script>
-    <script>
-      $(document).ready(function(){
-      $('#top-menu').prmenu();
-      });
-    </script>
-    <ul id="top-menu">
-      <li><a href="{{ '/' | relative_url }}">トップページ</a></li>
-      <li><a href="#">メニュー #2</a>
-	<ul>
-	  <li><a href="https://www.ibm.com/cloud-computing/jp/ja/">IBM Cloud</a></li>
-	  <li><a href="#">サブアイテム</a>
-            <ul>
-              <li><a href="{{ '/sub1' | relative_url }}">サブアイテム #2-2-1</a></li>
-              <li><a href="{{ '/sub2' | relative_url }}">サブアイテム #2-2-2</a></li>
-              <li><a href="{{ '/sub3' | relative_url }}">サブアイテム #2-2-3</a></li>
-            </ul>
-	  </li>
-	  <li><a href="https://qiita.com/MahoTakara">Qiita @MahoTakara</a></li>
-	</ul>
-      </li>
-      <li><a href="https://kubernetes.io/">Kubernetes Home page</a></li>
-      <li><a href="#">メニュー #4</a>
-	<ul>
-	  <li><a href="#">アイテム #4-1</a></li>
-	  <li><a href="#">アイテム #4-2</a>
-            <ul>
-              <li><a href="#">サブアイテム #4-2-1</a></li>
-              <li><a href="#">サブアイテム #4-2-2</a></li>
-              <li><a href="#">サブアイテム #4-2-3</a></li>
-            </ul>
-	  </li>
-	  <li><a href="#">アイテム #4-3</a></li>
-	</ul>
-      </li>
-      <li><a href="#">メニュー #5</a></li>
-    </ul>
-    -->
-    <!------------ メニューバー ------------->
-    
-
-    <div class="wrapper">
-
- 
-      
-      <!-- サブ・ディレクトリへのリンク -->
-      <sidemenu>
-	<ul>
-	  <li class="sidemenu"><a href="{{ '/' | relative_url }}">ホーム/研究室紹介/アクセス</a></li>
-	  <li class="sidemenu"><a href="{{ '/sub1' | relative_url }}">プロフィール </a></li>
-	  <li class="sidemenu"><a href="{{ '/sub2' | relative_url }}">論文/プレプリント/ノート</a></li>
-	  <li class="sidemenu"><a href="{{ '/sub3' | relative_url }}">講演履歴/世話人/出張予定</a></li>
-	  <li class="sidemenu"><a href="{{ '/sub4' | relative_url }}">講義履歴/講義資料</a></li>
-	  <li class="sidemenu"><a href="{{ '/sub5' | relative_url }}">リンク/お役立ち情報 </a></li>
-	   <li class="sidemenu"><a href="{{ '/sub6' | relative_url }}">数学パズル/その他</a></li>
-      <!--  <p>Hosted on <a href="https://pages.github.com">GitHub Pages</a> using the Dinky theme</p>-->
-        <p><big><a class="buttons github" href="{{ site.github.repository_url }}">View On GitHub</a><big></p>
-	</ul>
-      </sidemenu>
-      <!--  Markdown の本体 -->
-      <section>
-	{{ content }}
-      </section>
-      <footer>
-      <!--
-        <p>Hosted on <a href="https://pages.github.com">GitHub Pages</a> using the Dinky theme</p>
-        <p><big><a class="buttons github" href="{{ site.github.repository_url }}">View On GitHub</a><big></p>
-        -->
-      </footer>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% include legacy.html %}
+  {% assign section = page.section | default: 'article' %}
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  {% if section == 'home' %}
+    <link rel="stylesheet" href="{{ '/assets/css/tree.css' | relative_url }}">
+    <script defer src="{{ '/assets/js/tree.js' | relative_url }}"></script>
+  {% endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/extras.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/js/extras.js' | relative_url }}"></script>
+</head>
+<body id="top" data-section="{{ section }}">
+  <a class="skip" href="#markdown">本文へ</a>
+  <header class="toolbar{% if section == 'home' %} over-intro{% endif %}">
+    {% unless section == 'home' %}<a class="signature" href="{{ '/' | relative_url }}">岩井雅崇</a>{% endunless %}
+    <div class="tools">
+      <a id="toc-link" href="#toc" hidden>目次</a>
+      <details id="menu">
+        <summary><span class="bars" aria-hidden="true"></span>メニュー</summary>
+        <div class="menu-sheet">
+          <nav id="site-menu" aria-label="サイト内の案内">
+            {% capture tree_links %}{% include menu.md %}{% endcapture %}
+            {{ tree_links | markdownify | replace: ' id="', ' data-id="' }}
+          </nav>
+          <div class="menu-foot">
+            <a href="{{ '/' | relative_url }}">ホーム</a>
+            <a href="{{ '/' | relative_url }}#news">ニュース</a>
+            <a href="{{ '/' | relative_url }}#seminar">セミナーを志望される方</a>
+            <a lang="en" href="https://masataka123.github.io/blog3_e/">English Version</a>
+          </div>
+        </div>
+      </details>
+      <a class="to-top" href="#top"><span aria-hidden="true">↑</span> トップ</a>
     </div>
-    
-  </body>
+  </header>
+
+  {% assign body = content | strip
+    | replace: 'href="https://masataka123.github.io/blog3/', 'href="/blog3/'
+    | replace: 'src="https://masataka123.github.io/blog3/', 'src="/blog3/' %}
+  <main id="content">
+    {% if section == 'home' %}
+      {% comment %}見出しと最初の段落を木の上へ。所属などは下の基本情報をそのまま参照する。{% endcomment %}
+      {% assign intro = body | split: '</p>' | first | append: '</p>' %}
+      {% assign name = intro | split: '</h1>' | first | append: '</h1>' %}
+      <div class="intro">
+        {{ name }}
+        <div class="roman" lang="en">{{ site.title }}</div>
+        <div class="bio">
+          {%- assign facts = body | split: '<li>' -%}
+          {%- assign labels = "所属,身分,専門" | split: ',' -%}
+          {%- for key in labels -%}
+            {%- assign prefix = key | append: ': ' -%}
+            {%- for fact in facts -%}
+              {%- assign label = fact | split: '</li>' | first -%}
+              {%- if label contains prefix -%}<span>{{ label | remove_first: prefix }}</span>{% break %}{%- endif -%}
+            {%- endfor -%}
+          {%- endfor -%}
+        </div>
+        {{ intro | remove_first: name }}
+      </div>
+      {% include tree.html %}
+      {% assign body = body | remove_first: intro
+        | replace: 'href="/blog3/sub2/">chatGPTが書いたノート', 'href="/blog3/notes/#chatgptが書いたノート">chatGPTが書いたノート'
+        | replace: '<h2 id="集会論文のニュース">', '<h2 id="集会論文のニュース"><span id="news"></span>'
+        | replace: '<h2 id="岩井のところでセミナーを志望される方">', '<h2 id="岩井のところでセミナーを志望される方"><span id="seminar"></span>'
+        | replace: '<h2 id="基本的な情報">', '<h2 id="基本的な情報"><span id="contact"></span>'
+        | replace: '<h2 id="アクセスランチマップ">', '<h2 id="アクセスランチマップ"><span id="access"></span>' %}
+    {% else %}
+      {% if section == 'profile' or section == 'others' or section == 'notes' or section == 'puzzles' or section == 'article' %}
+        {% assign start = body | slice: 0, 3 %}
+        {% if start == '<h1' %}
+          {% assign heading = body | split: '</h1>' | first | append: '</h1>' %}
+          <div class="page-heading">{{ heading }}</div>
+          {% assign body = body | remove_first: heading %}
+        {% endif %}
+      {% else %}
+        <div class="page-heading"><h1>{{ page.title }}</h1></div>
+      {% endif %}
+      {% include extras.html %}
+    {% endif %}
+    <nav id="toc" aria-label="このページの目次" hidden></nav>
+    <div id="markdown">{{ body }}</div>
+  </main>
+  <footer class="end">
+    <a href="{{ '/' | relative_url }}">岩井雅崇のホームページ</a>
+    <a lang="en" href="{{ site.github.repository_url | default: 'https://github.com/masataka123/blog3' }}">View On GitHub</a>
+    <a href="#top">↑ トップ</a>
+  </footer>
+</body>
 </html>

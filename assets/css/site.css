@@ -1,0 +1,138 @@
+:root {
+  --paper: #fbfaf7;
+  --ink: #312e28;
+  --muted: #675f50;
+  --leaf: #42583b;
+  --wine: #9d291d;
+  --rule: #d9cebc;
+  --measure: 820px;
+  --gutter: clamp(18px, 4vw, 50px);
+  --bar: 54px;
+  scroll-padding-top: calc(var(--bar) + 12px);
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 18px/1.85 Georgia, "Yu Mincho", "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Noto Serif CJK JP", "ＭＳ Ｐ明朝", serif;
+  font-kerning: normal;
+  text-underline-offset: .24em;
+}
+button, input { font: inherit; color: inherit }
+a { color: var(--wine); text-decoration: underline; text-decoration-color: #d6b7a5; text-decoration-thickness: 1px }
+a:hover { color: #72180e; text-decoration-color: currentColor }
+:focus-visible { outline: 2px solid #717e4e; outline-offset: 4px }
+.skip { position: fixed; left: 10px; top: -100px; background: var(--paper); padding: .35em 1em; z-index: 30 }
+.skip:focus { top: 8px }
+.toolbar, .tools, .tools summary, .menu-foot, .end { display: flex; align-items: center }
+.toolbar {
+  position: sticky; top: 0; z-index: 20;
+  min-height: var(--bar); padding: 0 var(--gutter);
+  background: rgba(251,250,247,.97); border-bottom: 1px solid var(--rule);
+  font-size: 16px;
+}
+.toolbar a, .toolbar summary, .end a { text-decoration: none; color: inherit }
+.toolbar a:hover, .toolbar summary:hover, .end a:hover { color: var(--wine); text-decoration: underline }
+.signature { font-size: 1.18em; letter-spacing: .16em; font-weight: bold }
+.tools { margin-left: auto; gap: 1.35em }
+.tools > a, .tools summary { line-height: 44px; white-space: nowrap }
+summary { cursor: pointer }
+.tools summary { list-style: none; gap: .52em }
+.tools summary::-webkit-details-marker { display: none }
+.bars { width: 14px; height: 10px; border-block: 1px solid; display: grid; align-items: center }
+.bars::after { content: ""; height: 1px; background: currentColor }
+.menu-sheet {
+  position: absolute; right: var(--gutter); top: 100%;
+  width: min(940px, 100% - 2 * var(--gutter)); max-height: calc(95vh - var(--bar)); overflow: auto;
+  background: var(--paper); border: 1px solid var(--rule); padding: 1.25rem 1.7rem;
+  box-shadow: 0 12px 30px #4634191f;
+}
+#site-menu { display: grid; grid-auto-flow: column; grid-template-rows: auto 1fr; gap: .5em 1em }
+#site-menu h2 { margin: 0; color: var(--leaf); font-size: 1.1em; letter-spacing: .08em; border-bottom: 1px solid var(--rule) }
+#site-menu ul { margin: 0; padding: 0; list-style: none }
+#site-menu a { display: inline-block; padding: .18em 0 }
+#site-menu h2 a { padding: 0 }
+#site-menu h2 a::after { content: ' ↗'; font-size: .8em }
+.menu-foot, .end { gap: .6em 1.5em; flex-wrap: wrap; border-top: 1px solid var(--rule); color: var(--muted) }
+.menu-foot { margin-top: 1em; padding-top: .8em }
+#content, .end { width: min(var(--measure), 100% - var(--gutter) * 2); margin-inline: auto }
+#content { min-height: 65vh }
+.end { margin-block: 4rem 2rem; padding-top: 1rem; font-size: .84em }
+.end a:last-child { margin-left: auto }
+[data-section="home"] #content { width: 100% }
+[data-section="home"] :is(#markdown,#toc) { width: min(var(--measure), 100% - var(--gutter) * 2); margin-inline: auto }
+.intro { text-align: center; padding: 1.65rem var(--gutter) .45em; font-size: 16px; line-height: 1.65 }
+.intro h1 { font-size: clamp(32px, 3.2vw, 41px); letter-spacing: .28em; padding-left: .28em; margin: 0; line-height: 1.3 }
+.roman { color: var(--muted); font-size: 1.23em; font-style: italic; letter-spacing: .09em }
+.bio { margin-top: .5em }
+.bio span + span { margin-left: 1em }
+.bio span:last-child { display: block; margin: 0 }
+.intro p { margin: .1em 0; font-size: .93em }
+.intro p a { white-space: nowrap; font-size: 1.08em }
+@media (min-width: 900px) {
+  [data-section="home"] .toolbar { position: fixed; right: 0; left: 0; padding-right: 1.5em }
+  .toolbar.over-intro { background: transparent; border-color: transparent; pointer-events: none }
+  .over-intro .tools { pointer-events: auto; background: var(--paper); padding-left: 1em }
+  .over-intro #toc-link { display: none }
+}
+.page-heading { margin: 2em 0 1.25em; text-align: center }
+.page-heading h1 { margin: 0; font-size: clamp(1.5em, 3.3vw, 2.1em); letter-spacing: .09em; line-height: 1.45; text-wrap: balance }
+.page-heading::after { content: ''; display: block; width: 2.6em; margin: .68em auto 0; height: 2px; background: #aca17c }
+#toc { margin-block: 1.5em 2em; font-size: .91em; line-height: 1.65 }
+#toc details { padding: .72em 1.25em; border-block: 1px solid var(--rule); background: #f7f4ed }
+#toc summary { color: var(--leaf); font-weight: bold; letter-spacing: .09em }
+#toc ul { display: flex; flex-wrap: wrap; gap: .4em 1.6em; margin: .7em 0 .25em; padding: 0; list-style: none }
+#toc .chapter { font-weight: bold }
+#toc .related { display: inline-block; margin: .4em 0 .25em }
+[data-section="links"] #toc .chapter { width: 100% }
+[data-section="home"] #toc { margin-top: 1em; margin-bottom: .4em }
+[data-section="home"] #toc details { padding: .25em 0; background: none; border: none }
+[data-section="home"] #toc summary { font-weight: normal; font-size: .94em; color: var(--muted) }
+#markdown { overflow-wrap: anywhere; line-break: strict }
+#markdown :is(h1,h2,h3,h4) { line-height: 1.54; margin: 1.8em 0 .65em; letter-spacing: .035em; text-wrap: pretty }
+#markdown > :first-child { margin-top: .65em }
+#markdown h1, [data-section="home"] #markdown h2 { font-size: 1.38em; padding-bottom: .26em; border-bottom: 1px solid #cabc9f }
+#markdown h2 { color: var(--leaf); font-size: 1.19em }
+[data-section="home"] #markdown h2 { color: var(--ink) }
+#markdown h3 { font-size: 1.07em }
+#markdown :is(h1,h2) + :is(h2,h3) { margin-top: 1em }
+#markdown p { margin: .95em 0 }
+#markdown ul, #markdown ol { padding-left: 1.55em; margin: .75em 0 }
+#markdown li { padding-left: .18em; margin-block: .55em }
+#markdown li::marker { color: #8c7750 }
+#markdown li > p { margin-block: .4em }
+#markdown img { display: block; max-width: 100%; height: auto; margin: 1.25em auto }
+#markdown iframe { max-width: 100% }
+#markdown table, #markdown pre { display: block; overflow-x: auto }
+#markdown blockquote { margin: 1.2em 0; padding: 0 1.1em; border-left: 3px solid var(--rule); color: var(--muted) }
+#markdown hr { border: 0; height: 1px; background: var(--rule); margin: 2em 0 }
+#markdown :is(h1,h2,h3):target { color: var(--wine) }
+[data-section="publications"] #markdown li { line-height: 1.65; margin: 0; padding: .9em .2em; border-bottom: 1px dotted var(--rule) }
+[data-section="publications"] #markdown li a { display: inline-block; max-width: 100%; font-size: .95em }
+[data-section="home"] #markdown ul:first-of-type li { margin-block: .95em }
+@media (max-width: 880px) {
+  #site-menu { grid-template-rows: auto; grid-template-columns: minmax(6em, 30%) 1fr; grid-auto-flow: row; column-gap: 1.1em }
+  #site-menu h2 { grid-column: 1; font-size: 1em; margin-top: .4em; align-self: start }
+  #site-menu ul { grid-column: 2 }
+  #site-menu li a { padding-block: .35em; text-wrap: pretty; word-break: keep-all; overflow-wrap: anywhere }
+}
+@media (max-width: 680px) {
+  :root { --bar: 46px }
+  body { font-size: 16px; line-height: 1.85 }
+  .toolbar { font-size: 14px; padding: 0 14px }
+  .signature { font-size: 16px; letter-spacing: .05em }
+  .tools { gap: .9em }
+  .menu-sheet { right: 0; width: 100%; font-size: 15px; padding: 1rem }
+  .intro { padding: .85em .6em .35em; font-size: clamp(13px, 3.75vw, 16px) }
+  .intro p { white-space: pre-line; font-size: .96em }
+  .bio span + span { margin-left: .6em }
+  .page-heading { margin: 1.3em 0 1em }
+  #toc details { padding: .8em }
+  #toc ul { gap: .58em 1.2em }
+  #markdown :is(h1,h2,h3) { letter-spacing: .01em }
+  #markdown h1, [data-section="home"] #markdown h2 { font-size: 1.25em }
+  #markdown ul, #markdown ol { padding-left: 1.25em }
+  .end { gap: .5em 1em }
+}

@@ -1,5 +1,6 @@
 ---
 layout: default
+section: home
 ---
 
 # **岩井雅崇**

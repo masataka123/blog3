@@ -1,0 +1,72 @@
+{% case page.section %}
+  {% when 'works' %}
+    {% assign guide_left = '04' %}
+    {% assign guide_right = '02' %}
+    {% assign name_left = 'リーフェ' %}
+    {% assign name_right = 'クラウス' %}
+  {% when 'links' %}
+    {% assign guide_left = '16' %}
+    {% assign guide_right = '01' %}
+    {% assign name_left = 'レイ' %}
+    {% assign name_right = 'ニーナ' %}
+  {% when 'puzzles' %}
+    {% assign guide_left = '11' %}
+    {% assign guide_right = '06' %}
+    {% assign name_left = 'ノア' %}
+    {% assign name_right = 'エリック' %}
+{% endcase %}
+
+{% if guide_left %}
+  <aside class="page-guides" aria-label="{{ name_left }}と{{ name_right }}の案内">
+    <img src="{{ '/assets/portraits/' | append: guide_left | append: '.svg' | relative_url }}" width="104" height="104" alt="{{ name_left }}">
+    {% case page.section %}
+      {% when 'works' %}
+        {% comment %}トップの同じ二人の会話を共用する。{% endcomment %}
+        {% capture dialogue %}{% include dialogue.md %}{% endcapture %}
+        {% assign pair = '### ' | append: name_left | append: ' × ' | append: name_right %}
+        {% if dialogue contains pair %}
+          {% assign lines = dialogue | split: pair | last | split: '###' | first | split: '「' %}
+          <div class="guide-talk">
+            {% for line in lines offset:1 limit:2 %}
+              <span>{{ line | split: '」' | first | escape | replace: '/', '<br>' }}</span>
+            {% endfor %}
+          </div>
+        {% endif %}
+      {% when 'links' %}
+        <div class="guide-search" role="search" hidden>
+          <label for="links-query">リンクを絞り込む</label>
+          <input id="links-query" type="search" placeholder="名前・分野・キーワード" aria-controls="markdown">
+          <div>
+            <output for="links-query"></output>
+            <button type="button" hidden>解除</button>
+          </div>
+        </div>
+      {% when 'puzzles' %}
+        <button type="button" id="random-puzzle" hidden>おまかせで１問</button>
+    {% endcase %}
+    <img src="{{ '/assets/portraits/' | append: guide_right | append: '.svg' | relative_url }}" width="104" height="104" alt="{{ name_right }}">
+  </aside>
+{% endif %}
+
+{% comment %}sub6/数字_名前/index.md の番号から前後の問題を探す。{% endcomment %}
+{% assign parts = page.path | split: '/' %}
+{% if parts[0] == 'sub6' and parts[2] == 'index.md' %}
+  {% assign number = parts[1] | split: '_' | first | plus: 0 %}
+  {% if number > 0 %}
+    {% assign before = number | minus: 1 %}
+    {% assign after = number | plus: 1 %}
+    {% for item in site.pages %}
+      {% assign path_parts = item.path | split: '/' %}
+      {% if path_parts[0] == 'sub6' and path_parts[2] == 'index.md' %}
+        {% assign n = path_parts[1] | split: '_' | first | plus: 0 %}
+        {% if n == before and n > 0 %}{% assign prev_puzzle = item.url %}{% endif %}
+        {% if n == after %}{% assign next_puzzle = item.url %}{% endif %}
+      {% endif %}
+    {% endfor %}
+    <nav class="puzzle-nav" aria-label="数学パズル">
+      {% if prev_puzzle %}<a href="{{ prev_puzzle | relative_url }}">← 前の問題</a>{% endif %}
+      <a class="puzzle-list" href="{{ '/sub6/' | relative_url }}">問題一覧</a>
+      {% if next_puzzle %}<a href="{{ next_puzzle | relative_url }}">次の問題 →</a>{% endif %}
+    </nav>
+  {% endif %}
+{% endif %}
