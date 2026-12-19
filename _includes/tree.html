@@ -17,7 +17,7 @@
     {% endfor %}
   </div>
   <template class="tree-dialogue">
-    {% capture dialogue %}{% include dialogue.md %}{% endcapture %}
-    {{ dialogue | markdownify }}
+    {% assign dialogue = site.md | where: "part", "dialogue" | first %}
+    {{ dialogue.content }}
   </template>
 </nav>

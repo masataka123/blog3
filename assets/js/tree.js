@@ -1,4 +1,4 @@
-// リンクの編集は _includes/menu.md、台詞の編集は _includes/dialogue.md で行います。
+// 00_ここを編集/木とキャラクター/_md にメニューと台詞の原稿があります。
 (() => {
   const tree = document.querySelector('.iwai-tree');
   if (!tree) return;

@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>岩井雅崇 ｜ ホームページ更新マニュアル</title>
+<style>
+:root{--bg:#faf8f1;--ink:#203932;--dim:#58665e;--pine:#145345;--red:#943f2c;--rule:#d8d9ca;--soft:#eaf0e8;--serif:"Hiragino Mincho ProN","Yu Mincho",serif}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);margin:auto;max-width:990px;padding:0 4% 30px;font:16px/1.75 "Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;overflow-wrap:anywhere}
+a{color:var(--pine);text-decoration-thickness:1px;text-underline-offset:4px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--rule);border-radius:6px;background:white;padding:5px 14px}
+a:hover,button:hover,summary:hover{color:var(--red)}
+:focus-visible{outline:3px solid #b26323;outline-offset:3px}
+header,footer,.spread,.row,.flow,.tags,.copyline{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,footer,.spread,.copyline{justify-content:space-between}
+header{padding:20px 0;border-bottom:1px solid var(--rule)}
+.brand{font:600 18px/1.5 var(--serif);letter-spacing:.045em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand svg{color:var(--pine);width:35px;height:35px}
+.tags{gap:0}.tags button:first-child{border-radius:7px 0 0 7px}.tags button+button{border-left:0;border-radius:0 7px 7px 0}
+.tags button[aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}
+footer{margin-top:45px;border-top:1px solid var(--rule);padding-top:15px}
+footer,.hint,.tags,.copyline,small,.intro{font-size:14px;color:var(--dim)}
+h1,h2{font-family:var(--serif);line-height:1.45}
+h1{font-size:clamp(26px,4vw,36px);margin:8px 0 10px;letter-spacing:.035em}
+h2{font-size:21px;margin:30px 0 13px}
+h3,p{margin:8px 0}
+.kicker{color:var(--red);font-size:14px;font-weight:bold;letter-spacing:.08em}
+.hero{margin:28px 0 20px}
+.find{display:flex;gap:8px;background:white;padding:9px 15px;align-items:center;border:1px solid #839689;border-radius:9px}
+.find input{flex:1;min-width:0;border:none;background:none;padding:4px}
+.find svg{width:23px;height:23px}
+.find:focus-within{box-shadow:0 0 0 2px #297557}
+.find input:focus{outline:0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card{position:relative;background:#fffefa;border:1px solid var(--rule);border-radius:9px;display:grid;padding:14px 34px 14px 16px;text-decoration:none}
+.card:nth-child(-n+3){background:var(--soft);border-color:#cedacc}
+.card:hover{border-color:currentColor}
+.card b{font-size:17px}
+.card:after,.item:after{content:"›";font:24px/1 Georgia;color:var(--red)}
+.card:after{position:absolute;right:14px;top:calc(50% - 12px)}
+details{border-top:1px solid var(--rule)}
+details:last-child{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:bold;padding:12px 5px}
+summary::marker{color:var(--red)}
+summary small{float:right;font-weight:400}
+.item{display:flex;justify-content:space-between;align-items:center;gap:12px;line-height:1.55;background:#fffefa;border-top:1px solid #e8e8dd;padding:12px 15px;text-decoration:none}
+.item small{margin-left:auto;text-align:right;max-width:50%}
+.item:hover{background:var(--soft)}
+nav{margin:24px 0}
+.sheet{max-width:760px;margin:auto}
+.meta{font-size:14px;color:var(--red)}
+.files{background:var(--soft);border-left:4px solid var(--pine);border-radius:0 8px 8px 0;margin-top:20px;padding:14px 18px}
+.files b{display:block;color:var(--pine);overflow-wrap:anywhere}
+.files .copy{font-size:13px;padding:3px 10px;margin:4px 0 0;background:#fffefa}
+.files div{margin:5px 0}
+.step{counter-reset:i}
+.step section{position:relative;padding-left:43px;margin:24px 0}
+.step section:before{counter-increment:i;content:counter(i);position:absolute;left:0;top:0;width:30px;line-height:30px;text-align:center;border-radius:50%;color:white;background:var(--pine);font-family:Georgia}
+.step strong{font-size:18px}
+.sample{margin:12px 0;border:1px solid var(--rule);border-radius:7px;background:#fff}
+.copyline{padding:6px 12px;border-bottom:1px dashed var(--rule);color:var(--pine);font-weight:600}
+.copyline button{padding:2px 10px;font-size:13px}
+pre{padding:12px 14px;margin:0;font:15px/1.65 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
+.note{padding:13px 17px;background:#f7ecd9;border-radius:7px;color:#673720}
+.flow{margin-top:24px;font-size:15px}
+.publish{display:inline-block;border-radius:7px;padding:9px 16px;background:var(--pine);color:white;text-decoration:none}
+.publish:hover{background:#723722;color:white}
+@media(max-width:740px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:10px 22px 10px 10px}.card:after{right:7px}.card b{font-size:15px}.card small{font-size:12px}.tags button{font-size:13px;padding:4px 9px}.brand{font-size:16px}header{gap:8px}.item small{display:none}.step section{padding-left:34px}.step section:before{width:25px;line-height:25px}.files{padding:10px 12px}.hero{margin:18px 0 10px}.find{padding:6px 10px}h2{font-size:19px;margin:21px 0 9px}}
+@media print{body{font-size:11pt;max-width:none;background:white;color:black;padding:0}header{padding:0 0 6pt}.sheet{max-width:none}button,nav,footer,.find,.tags,.flow,.related,.intro{display:none!important}h1{font-size:19pt}.step section,.sample,.files,details{break-inside:avoid}.step section:before{color:black;border:1px solid}.step section{margin:12px 0}.item,summary{padding:3px}.cards{gap:4px}pre{font-size:10pt}a{text-decoration:none;color:black}}
+</style>
+<header>
+<a href="#home" class="brand"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M19 37V13h2v24zM9 36q11-4 22 0v2H9zM18 18Q5 20 5 6q13 0 13 12M22 16Q21 2 36 4q-1 13-14 12M18 29Q5 31 2 18q14-1 16 11M22 28q2-12 16-10-2 12-16 10"/></svg>岩井雅崇　ホームページ更新マニュアル</a>
+<div class="tags" aria-label="編集するサイト"><button id="ja">日本語版</button><button id="en">英語版</button></div>
+</header>
+<main id="main"></main>
+<noscript>JavaScript を有効にするか、同じフォルダの「はじめに.md」を開いてください。</noscript>
+<footer><span id="location"></span><button onclick="window.print()">この画面を印刷</button></footer>
+<script>
+const $=id=>document.getElementById(id);
+let en=false,q='',all,root,edit;
+const names=['トップ・ニュース','プロフィール','研究内容・研究室紹介','論文・プレプリント','出張・講演・集会','講義','ノート','制作物一覧','リンク集','数学パズル一覧','その他','数学とAIまとめと岩井の意見'];
+const file=n=>String(n).padStart(2,'0')+'_'+names[n]+'.md';
+const E=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+function tasks(){
+root=en?'blog3_e':'blog3';edit=root+'/00_ここを編集/';
+const L=(j,e)=>en?e:j,A='個別記事/その他の記事/',M='木とキャラクター/_md/メニュー.md',D='木とキャラクター/_md/キャラクターの台詞.md',S=L('sub6','sub4'),F='01_更新マニュアル/新しい記事のひな形.md';
+const app=L('新しい数学アプリ','Math App'),intro=L('アプリの紹介文を書きます。','Introduce the app here.'),link='- ['+app+'](/'+root+'/works/math-app/)',post=A+'数学アプリ.md';
+const top=L('集会・論文のニュース','News'),pic='!['+L('アプリの画面','App screenshot')+'](/'+root+'/picture/app.png)';
+const start=(title,path,body)=>'---\nlayout: default\ntitle: '+title+'\npermalink: '+path+'\n---\n\n# '+title+'\n\n'+body;
+const guide='既存の --- で挟まれた設定はそのままにします。';
+const out={};let group;
+const add=(id,title,files,steps,related,note='',level=1,keywords='')=>{out[id]={id,title,files:files.map(f=>typeof f==='number'?edit+file(f):f.startsWith('@')?f.slice(1):edit+f),steps,related:related.split(' '),note,level,group,keywords}};
+const heading=x=>'⌘F で「'+x+'」を検索し、その見出しの下を編集します。';
+group='トップ・プロフィール・基本操作';
+add('news','ニュースを追加・削除する',[0],[
+['掲載欄を選ぶ',heading(top)+L('研究以外のお知らせなら「その他のニュース」を選びます。','')],
+['先頭に1行追加する','既存の箇条書きの先頭に新しい行を挿入します。古いお知らせを取り下げるときは、その項目だけを削除します。',['追加例',L('- [研究集会](https://example.org/)を開催します。','- I am organizing a [conference](https://example.org/).')]]],
+'conference papers basic','論文・講演の履歴とトップは別々に管理します。URLや日程は実際のものに置き換えてください。');
+add('contact','所属・連絡先・トップの挨拶を直す',[0],[
+['変更したい行を探す',heading(L('基本的な情報','Home'))+'挨拶は原稿の冒頭にあります。'],
+['項目名と並びを保つ',L('所属・身分・専門','Affiliation、Position、Major')+' は木の上にも反映されます。コロンの後ろだけを直します。',['メールの例','- Email: name[at]example.org']]],'profile news','',1,'メール アドレス 電話 名前 教員 部屋 住所');
+add('profile','プロフィール・職歴・研究費・アクセスを更新する',[1],[
+['見出しに移動する',L('「職歴」「競争的資金等」「受賞」「アクセス・ランチマップ」などを検索します。','「Employment」「Grants」「Awards」「Access」などを検索します。')],
+['該当する行を更新する','新しい項目なら日付順を確認して隣の行をまねます。アクセス先が変わったらトップの住所欄も確認します。']],'contact links','',1,'科研費 経歴 CV 道順 地図');
+add('basic','Markdownの書き方と目次',[],[
+['直したいページの .md を開く',guide+'本文は通常の文章と同じように直せます。段落を分けるには空行、段落内の改行には行末に半角空白を2つ入れます。'],
+['見出しやリンクを足す','記号の後には半角空白を入れます。主に # と ## の見出しから目次が作られます。ページの表題は除かれる場合があります。',['書き方','## 新しい見出し\n\nここが **太字** です。\n\n- 項目その1\n- [表示する名前](https://example.org/)']],
+['保存する','⌘S で保存します。ファイル名の末尾が .md のままか確認します。']],'new broken','見出しを変更すると、その箇所に飛ぶ # 付きのリンクも変更が必要な場合があります。');
+group='研究・講演・教育';
+add('research','研究内容・研究室紹介を直す',[2],[
+['紹介文を探す',L('「研究内容(簡易版)」「漫画で見る岩井の研究」「研究内容(詳しい版)」から該当箇所を探します。','Research Interests の本文を編集します。日本語の研究漫画はリンク先にあります。')],
+['本文を編集する',guide+'進学希望者への案内はトップの「'+L('岩井のところでセミナーを志望される方','Prospective Students')+'」です。']],'comic notes contact');
+add('papers','論文・プレプリント・解説を追加する',[3],[
+['掲載先を決める',heading(L('プレプリント','Preprints'))+'掲載済みなら「'+L('論文','Papers')+'」へ進みます。'],
+['既存の1件を参考に追記する','著者、タイトル、掲載誌、DOI、arXiv の順序を周囲に合わせます。解説を付けるときは該当する論文の末尾にリンクを足します。',['解説の追加例','['+L('論文解説','Commentary')+'](https://example.org/commentary/)']]],'accepted news works','',1,'arxiv preprint 出版 小林');
+add('accepted','プレプリントが採択・出版されたら',[3],[
+['該当項目を切り取る','タイトルで検索し、次の項目の直前まで、改行されたリンクも含めて選びます。'],
+['掲載済みの欄に移す',heading(L('論文','Papers'))+'掲載誌や DOI を追記し、arXiv と解説リンクが残っているか確認します。']],'papers news','',1,'アクセプト accept');
+add('trip','出張予定を追加・削除する',[4],[
+['予定を探す',heading(L('出張予定','Schedule'))],
+['予定を日付順に入れる','終了したらその項目だけを削除します。講演した場合は別途、講演履歴にも残します。',['追加例',L('- 2027年4月に[研究集会](https://example.org/)に参加します。','- April 2027, [Conference](https://example.org/)')]]],'talk conference','履歴や主催記録は残しておきます。');
+add('talk','講演・セミナーの履歴を追加する',[4],[
+['履歴の見出しに移動する',heading(L('講演履歴','Talks'))],
+['講演を1件追加する',L('「研究集会」または「セミナー」','「Conferences」または「Seminars」')+'の該当期間に、講演題目・場所・日付・講演ページのリンクを追記します。']],'trip conference image');
+add('conference','主催する研究集会を掲載する',[4],[
+['主催の欄を選ぶ',heading(L('世話人・オーガナイザー','Organizing'))],
+['開催記録を追記する',L('「研究集会・ワークショップ」','「Conference・Workshop」')+'で、集会名に公式ページをリンクし、会場や日付を書きます。',['追加例',L('- [研究集会名](https://example.org/)　大阪大学、2027年4月','- [Workshop](https://example.org/), Osaka, April 2027')]]],'news trip talk','',1,'世話人 オーガナイザー 開催 ワークショップ');
+add('teaching','新年度の講義・講義資料を追加する',[5],[
+['年度を追加する','新しい年度の見出しを、直近の年度の上に作ります。',['年度と講義の例',L('## **2027年度**\n\n- [講義名](https://example.org/)','### **2027**\n\n- [Course title](https://example.org/)')]],
+['資料を案内する','講義名や資料名から公開先にリンクします。独立した講義サイトの中身を直す場合はそのサイト側を編集します。']],'image notes');
+add('notes','ノート・教科書一覧を掲載する',[6],[
+['掲載する欄を決める',L('「岩井が書いたノート」と「ChatGPTが書いたノート」を区別します。教科書一覧は冒頭にあります。','「Note」と「Notes Written by ChatGPT」を区別します。教科書一覧は冒頭にあります。')],
+['リンクを追加する','公開URLを用意し、同じ種類のノートの下に追記します。',['例','- ['+L('ノートの題名','Lecture notes')+'](/'+root+'/pdf/notes.pdf)']]],'image menu research','教科書のファイル名を変えた場合は木や研究室紹介など、同じリンクを使う箇所も確認します。');
+group='制作物・数学とAI・漫画・リンク';
+add('works','アプリや制作物を一覧に載せる',[7],[
+['掲載先を選ぶ',L('「論文解説」「漫画」「プログラミング」','「Paper Digests」「Comics」「Programming」')+'などの見出しを探します。'],
+['作品のリンクを足す','公開済みのURLがあればこれだけです。IwaXiv など別サイトの本文はそのサイトで変更します。',['例','- ['+app+'](https://example.org/)']]],'new news menu','',1,'IwaXiv プログラミング');
+add('ai','数学とAIまとめと岩井の意見を直す',['@blog3/00_ここを編集/'+file(11)],[
+['日本語版の11を開く','本文の「なぜAIを使うのか？」など、変更したい見出しを検索します。'],
+['該当箇所だけ直す','本文中の時点や改定日も確認します。記事名や公表時点が変わったら、トップと「その他」の紹介文も確認してください。',['変更前の例','## なぜAIを使うのか？\n\n現在の文章です。'],['変更後の例','## なぜAIを使うのか？\n\n新しい文章です。']]],'comic news language','この本文は日本語版だけにあります。「旧稿_岩井のAI情報まとめ.md」は別の原稿です。公開時は blog3 を選んでください。',1,'AIの意見 AIに対する意見 AIまとめ');
+add('comic','漫画を掲載・差し替えする',[7],[
+['掲載場所を選ぶ','一覧へのリンクは07、研究漫画の掲載箇所は02、数学とAIの漫画の掲載箇所は日本語版11です。'],
+['画像を入れ替える','日本語版の原画は blog3/picture/comics/Iwai_Research.png と blog3/sub6/AI_stand/Iwai_AI_2.png です。全掲載箇所を更新するなら同じ名前で置き換えます。'],
+['新作なら画像と案内を追加する','新作の本文に画像を貼り、07からそのページにリンクします。フォリオの設定資料集などトップの紹介文を変更する場合は00を開きます。']],'image works new','同名で画像だけ差し替える場合は、原稿の変更は不要です。',2,'フォリオ 設定資料集 OpenAI Math Digest');
+add('links','お役立ちリンクを追加する',[8],[
+['掲載見出しを探す','研究者や関連資料の一覧から近い分類を選びます。'],
+['リンクを1行追加する','見せたい名前を角括弧に、行き先を丸括弧に入れます。',['例','- ['+L('研究集会の一覧','Conferences')+'](https://example.org/)']]],'broken menu');
+group='個別記事・写真・パズル・ファイル';
+add('new','新しいページを作る',[post,7],[
+['ひな形を複製する',root+'/'+F+' をコピーし、上の「その他の記事」に貼り付けます。初回はフォルダがなければ作成します。ファイル名は内容に合わせて決めます。'],
+['ページ名、公開先、本文を直す','タイトルと # の行をそろえます。permalink は他のページと重複しない公開先です。ここには /'+root+' を付けません。',['原稿の例',start(app,'/works/math-app/',intro)]],
+['一覧からリンクする','アプリなら07、随筆なら10に1行追加します。リンクでは先頭に /'+root+' を付けます。',['一覧に追加する例',link]]],'draft language menu','公開先は https://masataka123.github.io/'+root+'/works/math-app/ です。ページを作るだけでは一覧や木に載りません。',2,'新規 作成 新しい記事 テンプレート');
+add('draft','下書き・改題・取り下げ',[],[
+['下書きをサイトに出さない','対象の .md の冒頭にある2本の --- の間に次の行を追加します。公開するときはこの行を外して一覧にリンクします。',['設定に追加','published: false']],
+['題名だけ変える','title があればその行と本文の見出し、各案内のリンク名を直します。公開URLを維持するには permalink を残します。'],
+['取り下げる','一覧・ニュース・木・吹き出し・他言語からのリンクを外します。URLを残すなら本文を終了案内に、ページを非表示にするなら下書きの設定にします。']],'new broken','公開リポジトリにPushすると、下書きもGitHubで読めます。非公開原稿はリポジトリの外で管理します。',2,'非公開 削除');
+add('image','画像やPDFを載せる・差し替える',['@'+root+'/picture/ または '+root+'/pdf/','@掲載するページの .md'],[
+['素材を保存する','例では picture に app.png、pdf に notes.pdf を置きます。全掲載先を新版にする場合は同名で差し替えます。旧版を残すなら別名にします。'],
+['原稿にリンクを書く','画像を拡大したい場合は2番目の例を使います。英語版から日本語版の素材を参照するときは /blog3/ で始めます。',['画像',pic],['クリックで原寸表示','['+pic+'](/'+root+'/picture/app.png)'],['PDF','['+L('資料を読む','Read the notes')+'](/'+root+'/pdf/notes.pdf)']]],
+'broken comic notes','新しく追加した画像・PDFもコミット対象に含めてください。',2,'image 画像 写真 置換');
+add('photo','写真を追加する',['個別記事/写真/03_研究室の写真（2026年3月以降）.md','@'+root+'/picture/'],[
+['写真を置く','picture に新しい画像を保存します。公開してよい写真か確認します。'],
+['見出しと写真を挿入する','既存の写真を参考に、写真を表示する場所に次のように書きます。',['例','## '+L('研究室の様子','Our laboratory')+'\n\n!['+L('集合写真','Group photo')+'](/'+root+'/picture/lab.jpg)']],
+['別の年度のページに分ける場合','新しいページを作り、10の「'+L('写真','Photo')+'」に案内を足します。']],'image new');
+const puzzleTitle=L('新しい問題','New puzzle'),puzzleUrl='/'+S+'/21_example/';
+add('puzzle','数学パズルを追加・訂正する',['個別記事/数学パズル/21_新しい問題.md',9],[
+['問題文だけを直す場合','個別記事 → 数学パズルで該当番号の原稿を開きます。例は「20_宅配便の箱.md」です。解答やコメントだけの訂正なら、ここで保存して終了です。'],
+['新しい問題なら次の番号で作る','20番の次に追加する場合の例です。公開先は /'+S+'/番号_短い英字/ とします。',['新しい原稿',start(puzzleTitle,puzzleUrl,L('問題文を入れます。','Write the question here.'))]],
+['一覧にも1行追加する','09の最初の問題リストに追加します。ランダム出題はこのリストを使います。前後の移動は公開先の番号を使います。順番を保つには、一覧も番号順にして欠番と重複を避けます。',['一覧に追加','- ['+puzzleTitle+'](/'+root+puzzleUrl+')']]],'new language','英語版では日本語のままの第2問を飛ばす設定になっています。',2,'パズルの解答 順番 掲載順 問題');
+group='木とキャラクター';
+add('menu','木やメニューの項目を変える',[M],[
+['枝を選ぶ',guide+'5つの見出しは順番を保ち、変更したい行を探します。'],
+['名前かリンク先を直す','角括弧が名前、丸括弧が行き先です。項目を増やすなら同じ形で1行足します。',['変更前',L('- [講演・研究集会](/blog3/sub3/)','- [Talks & Conferences](/blog3_e/sub3/)')],['変更後','- ['+L('講演・集会','Talks')+'](/'+root+'/sub3/)']],
+['木と一覧を確認する','PCの木、スマホの一覧、右上の共通メニューに反映されます。制作物一覧などの本文は独立しています。']],'dialogue works','研究と教育は各5件、制作物とその他は各6件まで、人物欄は2件です。範囲を外れると木の下に一覧が出ます。',2,'表示名 枝');
+add('dialogue','キャラクターの台詞を変更・追加する',[D],[
+['台詞を探す',guide+'「」の中を編集します。/ で改行でき、表示は1人につき2行までです。'],
+['新しい場面は末尾に足す','見出し、1人または2人の台詞、最後のリンクをセットにします。登場人物の名前と順番をそろえます。',['2人の例',L('### レイ × リーフェ\n\n- レイ「また新しい漫画を/描いたの？」\n- リーフェ「僕が主役だよ！」\n- [制作物一覧](/blog3/works/)','### Rei × Riefe\n\n- Rei「Another comic?」\n- Riefe「I’m the star!」\n- [Projects](/blog3_e/works/)')]],
+['公開後にその会話を確認する','上から数えた場面の順番から1を引いて指定します。例は先頭の会話です。',['確認用URL','https://masataka123.github.io/'+root+'/?scene=0']]],'show menu works','制作物とその他では、リーフェ × クラウス、サナエ × アレンのそれぞれ最初の会話を共用します。',2,'掛け合い セリフ 吹き出し');
+add('show','特定の吹き出しを確認する',[D],[
+['順番を調べる','原稿の ### で始まる見出し1つが1場面です。原稿を直さずに、上から確認したい場面まで数えます。'],
+['URLを開く','掲載順から1を引いた数字をトップのURLに付けます。追加前が264場面なら、次の265場面目はこのURLです。公開後の内容を確認できます。',['265場面目','https://masataka123.github.io/'+root+'/?scene=264']]],'dialogue menu','',1,'セリフ 表示 会話 台詞 番号');
+group='英語版・公開・トラブル';
+add('language','日本語だけ・英語だけの更新と日英の切替',['@blog3/00_ここを編集/ の対象原稿','@blog3_e/00_ここを編集/ の対象原稿'],[
+['片方だけならその版だけ直す','翻訳や空ページは不要です。英語版から日本語記事を案内するときは日本語だと明記します。',['例','- [Math and AI (in Japanese)](/blog3/sub6/AI_stand/)']],
+['新しい記事を両方に作る場合','相手の permalink を確認し、自分の冒頭の --- の間に alternate_url を1行足します。両方の公開先が /works/math-app/ なら両方に同じ行を書きます。',['追加例','alternate_url: /works/math-app/']],
+['それぞれの版で公開する','各一覧からのリンクと、右上の言語切替で往復できることを確認します。']],'new publish','既に対応している記事を加筆するときは、切替の設定を足す必要はありません。',2,'日英 翻訳 英訳');
+add('publish','GitHub Desktopで公開する',[],[
+['原稿を保存する','⌘S で保存し、GitHub Desktop の Current Repository が '+root+'、Current Branch が master か確認します。整理版を確認中のブランチでは公開操作を行いません。'],
+['変更を確かめてコミットする','Changes で意図した原稿・画像・PDFだけを選択します。Summary に変更点を書き、Commit to master を押します。'],
+['Push origin を押す','公開処理が完了したら下のトップから更新したページをたどります。両方の版を直した場合は、もう一方のリポジトリでも同じ操作をします。',['公開サイト','https://masataka123.github.io/'+root+'/']]],'broken undo','',1,'コミット プッシュ 更新方法');
+add('broken','反映されない・リンク切れ・画像が出ない',[],[
+['変更が届いたか確認する','保存、リポジトリ名、master、History のコミット、Push origin の順に確認します。GitHub の Actions で Pages が完了したらページを再読み込みします。'],
+['公開URLを確認する','リンク先は原稿のファイル名ではなく /'+root+'/ に permalink の先頭の / を除いて続けます。大小文字、末尾の /、見出しの # も確認します。'],
+['画像やPDFを確認する','素材をコミットしたか、パスと拡張子が一致するか確認します。古いURLを全ファイルから検索し、一覧・木・会話も調べます。']],'publish image undo','',2,'404 エラー 更新されない');
+add('undo','間違った変更を戻す',[],[
+['小さな修正なら書き直す','編集中なら ⌘Z、公開後なら該当行だけ直して再度コミットし、Pushします。'],
+['コミット全体を戻す場合','GitHub Desktop の History で対象と差分を確認します。右クリックして Revert Changes in Commit を選び、取り消し内容を確認してから Push します。'],
+['古い原稿を探す','このMacで整理前の状態を示すタグは v2.0-before-reorganization、木の導入前は v1.0-before-redesign です。']],'publish broken','同じコミット内の別の変更も戻ります。競合が出た場合は後から編集した原稿を保護してから解決してください。',3,'復元 バージョン 失敗 取り消し');
+return out;
+}
+
+const short=t=>t.id==='image'?'picture ／ pdf':t.files.length?t.files[0].split('/').filter(Boolean).pop():'';
+const item=t=>'<a class="item" href="#'+t.id+'">'+E(t.title)+'<small>'+E(short(t))+'</small></a>';
+function browse(){
+ const rows=Object.values(all),words=q.normalize('NFKC').toLowerCase().trim().split(/\s+/);
+ const matches=(...fields)=>words.every(w=>fields.flat(Infinity).join(' ').normalize('NFKC').toLowerCase().includes(w));
+ const score=t=>matches(t.title)?4:matches(t.title,t.keywords)?3:matches(t.title,t.keywords,t.files)?2:matches(t.title,t.keywords,t.files,t.steps,t.note)?1:0;
+ const found=rows.filter(score).sort((a,b)=>score(b)-score(a));
+ const hot={news:'ニュースを更新',papers:'論文を追加',trip:'出張予定を変更',ai:'AIの意見を修正',new:'新しいページを作成',image:'画像・PDFを掲載'};
+ $('results').innerHTML=q.trim()?'<h2>検索結果　'+found.length+' 件</h2>'+(found.map(item).join('')||'<p>「講演」「AI」「画像」など、短い言葉でもう一度お試しください。</p>')+'<p><button id="clear">すべての操作を表示</button></p>':
+ '<h2>よく使う操作</h2><div class="cards">'+Object.entries(hot).map(([id,title])=>'<a class="card" href="#'+id+'"><b>'+title+'</b><small>'+E(({new:'ひな形をコピー',image:'picture ／ pdf',ai:en?'日本語版の11':null})[id]||short(all[id]).replace('.md',''))+'</small></a>').join('')+
+ '</div><h2>目的別に探す</h2>'+Array.from(new Set(rows.map(t=>t.group))).map(g=>{const a=rows.filter(t=>t.group===g);return '<details><summary>'+g+'<small>'+a.length+' 件</small></summary>'+a.map(item).join('')+'</details>'}).join('');
+ if($('clear'))$('clear').onclick=()=>{q=$('search').value='';browse();$('search').focus()};
+}
+function render(){
+ all=tasks();
+ const t=Object.hasOwn(all,location.hash.slice(1))?all[location.hash.slice(1)]:null;
+ $('ja').setAttribute('aria-pressed',!en);$('en').setAttribute('aria-pressed',en);
+ $('location').textContent=t?.id==='ai'?'更新対象　blog3 ／ 日本語版':'更新対象　'+root+' ／ '+(en?'英語版':'日本語版');
+ if(!t){
+ $('main').innerHTML='<section class="hero"><div class="kicker">'+(en?'英語版':'日本語版')+'　／　'+root+'</div><h1>今日は何を更新しますか？</h1><p>原稿は <b>'+root+' → 00_ここを編集</b> にあります。</p></section>'+
+ '<div class="find"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input aria-label="操作を検索" id="search" type="search" placeholder="AI、講演、画像、リンク切れ など"></div>'+
+ '<div class="spread intro"><a href="#basic">初めての方へ　Markdownの基本</a><a href="#publish">GitHub Desktop の公開手順 →</a></div><div id="results" aria-live="polite"></div>';
+ $('search').value=q;$('search').oninput=e=>{q=e.target.value;browse()};browse();
+ }else{
+ const count=({show:'0',language:'1〜2',comic:'1〜',puzzle:'1〜2',draft:'1〜',publish:'更新内容による',undo:'更新内容による',broken:'調査後に判断',basic:'1'})[t.id]||t.files.length;
+ const sample=([name,code])=>'<div class="sample"><div class="copyline">'+E(name)+'<button type="button" class="copy" aria-live="polite">コピー</button></div><pre>'+E(code)+'</pre></div>';
+ $('main').innerHTML='<div class="sheet"><nav><a href="#home">← 操作を選び直す</a></nav><div class="kicker">'+(t.id==='ai'?'更新対象　blog3 ／ 日本語版':en?'英語版':'日本語版')+' ／ '+t.group+'</div><h1>'+t.title+'</h1><div class="meta">難易度　'+'★'.repeat(t.level)+'☆'.repeat(3-t.level)+'　 ／　 編集ファイル数の目安　'+count+'</div>'+
+ (t.files.length?'<div class="files"><small>Finder で開く場所'+(['new','puzzle'].includes(t.id)?'（作成例）':'')+'</small>'+t.files.map(f=>'<div>'+E(f.replace(/\/$/,'')).split('/').map((s,i,a)=>i===a.length-1?'<b>'+s+'</b>':s+'　›　').join('')+'</div>').join('')+'</div>':'')+
+ '<div class="step">'+t.steps.map(([name,body,...samples])=>'<section><strong>'+E(name)+'</strong><p>'+E(body)+'</p>'+samples.map(sample).join('')+'</section>').join('')+'</div>'+
+ (t.note?'<p class="note">'+E(t.note)+'</p>':'')+
+ (!['publish','broken','undo'].includes(t.id)?'<div class="flow"><b>⌘S で保存</b> → <a class="publish" href="#publish" id="go-publish">GitHub Desktop の公開手順を見る</a></div>':'')+
+ '<section class="related"><h2>関連する操作</h2>'+t.related.map(id=>item(all[id])).join('')+'<nav><a href="#home">← 操作を選び直す</a></nav></section></div>';
+ }
+ // 検索に使う原稿名をコピーする。新規作成の例や説明用のパスは除く。
+ document.querySelectorAll('.files b').forEach((name,i)=>{
+   if(!/^blog3(?:_e)?\/00_ここを編集\/.+\.md$/.test(t.files[i]) ||
+       (i===0 && ['new','puzzle'].includes(t.id)))return;
+   const button=document.createElement('button');
+   button.className='copy';button.type='button';button.textContent='ファイル名をコピー';
+   button.setAttribute('aria-live','polite');name.after(button);
+ });
+ if(t?.id==='ai'&&en)$('go-publish').onclick=()=>{en=false};
+ window.scrollTo(0,0);
+}
+$('main').addEventListener('click',async e=>{
+ const b=e.target;if(!b.matches('.copy'))return;
+ const filename=b.closest('.files');
+ const p=filename?b.previousElementSibling:b.parentElement.nextElementSibling;
+ try{await navigator.clipboard.writeText(p.textContent);b.textContent='コピーしました'}catch{
+ const r=document.createRange(),s=window.getSelection();r.selectNodeContents(p);s.removeAllRanges();s.addRange(r);
+ let ok=false;try{ok=document.execCommand('copy')}catch{}
+ b.textContent=ok?'コピーしました':'選択した箇所を ⌘C';
+ }
+ setTimeout(()=>b.textContent=filename?'ファイル名をコピー':'コピー',2500);
+});
+$('ja').onclick=()=>{en=false;render()};
+$('en').onclick=()=>{en=true;render()};
+document.querySelector('.brand').onclick=()=>{q='';if(location.hash==='#home')render()};
+window.addEventListener('hashchange',render);
+let expanded;
+window.addEventListener('beforeprint',()=>{if(!expanded){expanded=Array.from(document.querySelectorAll('details:not([open])'));expanded.forEach(d=>d.open=true)}});
+window.addEventListener('afterprint',()=>{if(expanded)expanded.forEach(d=>d.open=false);expanded=null});
+render();
+</script>
+</html>

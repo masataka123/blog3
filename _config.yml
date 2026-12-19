@@ -2,3 +2,11 @@ theme: jekyll-theme-dinky
 title: Masataka Iwai
 description: Homepage
 lang: ja-JP
+
+# 木と吹き出しはページ内で使い、単独のページとしては出力しない。
+collections_dir: 00_ここを編集/木とキャラクター
+collections:
+  md:
+    output: false
+exclude:
+  - 01_更新マニュアル

@@ -27,8 +27,8 @@
         <summary><span class="bars" aria-hidden="true"></span>メニュー</summary>
         <div class="menu-sheet">
           <nav id="site-menu" aria-label="サイト内の案内">
-            {% capture tree_links %}{% include menu.md %}{% endcapture %}
-            {% assign menu_html = tree_links | markdownify | replace: ' id="', ' data-id="'
+            {% assign tree_links = site.md | where: "part", "menu" | first %}
+            {% assign menu_html = tree_links.content | replace: ' id="', ' data-id="'
               | replace: 'の教科書一覧', 'の<wbr>教科書一覧' %}
             {{ menu_html }}
           </nav>

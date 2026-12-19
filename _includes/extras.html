@@ -27,15 +27,15 @@
     {% case page.section %}
       {% when 'works', 'others' %}
         {% comment %}トップの同じ二人の会話を共用する。{% endcomment %}
-        {% capture dialogue %}{% include dialogue.md %}{% endcapture %}
-        {% assign pair = '### ' | append: name_left | append: ' × ' | append: name_right %}
-        {% if dialogue contains pair %}
+        {% assign dialogue = site.md | where: "part", "dialogue" | first %}
+        {% assign pair = '>' | append: name_left | append: ' × ' | append: name_right | append: '</h3>' %}
+        {% if dialogue.content contains pair %}
           {% comment %}同じ二人の会話が複数あれば、最初の場面を使う。{% endcomment %}
-          {% assign appearances = dialogue | split: pair %}
-          {% assign lines = appearances[1] | split: '###' | first | split: '「' %}
+          {% assign appearances = dialogue.content | split: pair %}
+          {% assign lines = appearances[1] | split: '</ul>' | first | strip_html | split: '「' %}
           <div class="guide-talk">
             {% for line in lines offset:1 limit:2 %}
-              <span>{{ line | split: '」' | first | escape | replace: '/', '<br>' }}</span>
+              <span>{{ line | split: '」' | first | escape_once | replace: '/', '<br>' }}</span>
             {% endfor %}
           </div>
         {% endif %}
@@ -55,17 +55,17 @@
   </aside>
 {% endif %}
 
-{% comment %}sub6/数字_名前/index.md の番号から前後の問題を探す。{% endcomment %}
-{% assign parts = page.path | split: '/' %}
-{% if parts[0] == 'sub6' and parts[2] == 'index.md' %}
-  {% assign number = parts[1] | split: '_' | first | plus: 0 %}
+{% comment %}公開先 /sub6/番号_名前/ の番号から前後の問題を探す。{% endcomment %}
+{% assign parts = page.url | split: '/' %}
+{% if parts.size == 3 and parts[1] == 'sub6' %}
+  {% assign number = parts[2] | split: '_' | first | plus: 0 %}
   {% if number > 0 %}
     {% assign before = number | minus: 1 %}
     {% assign after = number | plus: 1 %}
     {% for item in site.pages %}
-      {% assign path_parts = item.path | split: '/' %}
-      {% if path_parts[0] == 'sub6' and path_parts[2] == 'index.md' %}
-        {% assign n = path_parts[1] | split: '_' | first | plus: 0 %}
+      {% assign path_parts = item.url | split: '/' %}
+      {% if path_parts.size == 3 and path_parts[1] == 'sub6' %}
+        {% assign n = path_parts[2] | split: '_' | first | plus: 0 %}
         {% if n == before and n > 0 %}{% assign prev_puzzle = item.url %}{% endif %}
         {% if n == after %}{% assign next_puzzle = item.url %}{% endif %}
       {% endif %}
