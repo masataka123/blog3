@@ -12,7 +12,7 @@ title: リンク集
 いつも共同研究者にはお世話になっている. ありがとうございます.  
 
 - [Shin-ichi Matsumura](https://sites.google.com/view/math-matsumura/home)
-- [Genki Hosono](https://genki-hosono.github.io/math/)
+- Genki Hosono<!-- [Genki Hosono](https://genki-hosono.github.io/math/) -->
 - [Sho Ejiri](https://researchmap.jp/shoejiri?lang=en)
 - [Chen Jiang](https://chenjiangfudan.github.io/home/)
 - [Haidong Liu](https://sites.google.com/view/liuhaidong/home?authuser=0)
@@ -35,8 +35,8 @@ Takayama 60で初めて全員集合するので何年後かに期待である.
 - [Tomoyuki Hisamoto](https://sites.google.com/view/t-hisamoto/)
 - [Takayuki Koike](https://tkoike.com)
 - [Ryosuke Nomura](https://sites.google.com/site/ryosukenomuramath/)
-- [Genki Hosono](https://genki-hosono.github.io/math/)
-- [Eiji Inoue](http://ithems-members.riken.jp/eijinoe/home.html)
+- Genki Hosono<!-- [Genki Hosono](https://genki-hosono.github.io/math/) -->
+- [Eiji Inoue](https://www.math.kyoto-u.ac.jp/ja/people/profile/eiji.inoue)
 - [Takahiro Inayama](https://sites.google.com/view/takahiro-inayama-webpage/home)
 - [Yuta Watanabe](https://sites.google.com/view/yuta-watanabe-math-webpage)
 - Yongpan Zou
@@ -63,7 +63,7 @@ Takayama 60で初めて全員集合するので何年後かに期待である.
 2024年度にショルツのCondensed mathematicsのセミナーを月一回やってた. かなり鍛えられた. 
 集会のホームページの[Condensed mathematicワークショップ](https://sites.google.com/view/condmathomu/home)に講演者全員の講演ノートがある. 汗と涙の結晶なので, ぜひとも有効活用してほしい. また色んな人に広めてほしい. 
 
-- [Yohsuke Matsuzawa](https://sites.google.com/brown.edu/yohsukematsuzawa/home)
+- [Yohsuke Matsuzawa](https://sites.google.com/view/yohsukematsuzawa/top)
 - [Makoto Enokizono](https://sites.google.com/site/enokizono000makoto/home)
 - [Kenta Hashizume](https://sites.google.com/view/hashizumekenta/)
 
@@ -83,8 +83,8 @@ Takayama 60で初めて全員集合するので何年後かに期待である.
 
 - [Takahiro Saito](https://www.math.chuo-u.ac.jp/~takahiro/)
 - [Hokuto Konno](https://www.ms.u-tokyo.ac.jp/~konno/eng_index.html)
-- [Keita Mikami](http://ithems-members.riken.jp/mikami/)
-- [Michiya Mori](https://www.ms.u-tokyo.ac.jp/~mmori/index.html)
+- [Keita Mikami](https://kmikami1022.github.io/keitamikami.github.io/index.html)
+- [Michiya Mori](https://www.eng.niigata-u.ac.jp/~mori/index.html)
 - [Tomohiro Hayase](https://thayafluss.notion.site/main)
 
 <!---
@@ -115,13 +115,13 @@ Takayama 60で初めて全員集合するので何年後かに期待である.
 - [Yohan Brunebarbe](https://www.math.u-bordeaux.fr/~ybrunebarbe/index.html)
 - [Benoît Cadorel](https://www.normalesup.org/~bcadorel/en.html)
 - [Junyan Cao](https://sites.google.com/site/junyancao/)
-- [Benoît Claudon](https://perso.univ-rennes1.fr/benoit.claudon/)
+- [Benoît Claudon](https://claudon.pages.math.cnrs.fr/)
 - [Jean-Pierre Demailly](https://www-fourier.univ-grenoble-alpes.fr/~demailly/) どうも最近ホームページが変わったらしい. 
 - [Ya Deng](https://ydeng.perso.math.cnrs.fr)
 - [Stéphane Druel](https://druel.perso.math.cnrs.fr)
 - [Daniel Greb](https://www.esaga.uni-due.de/daniel.greb/publications/)
 - [Henri Guenancia](https://hguenancia.perso.math.cnrs.fr/index.html)
-- [Andreas Höring](https://math.univ-cotedazur.fr/~hoering/)
+- Andreas Höring<!-- [Andreas Höring](https://math.univ-cotedazur.fr/~hoering/) -->
 - [Stefan Kebekus](https://cplx.vm.uni-freiburg.de/research/)  どうもValue Distribution Theory をleanで確立しているらしい. [Project VD](https://github.com/kebekus/ProjectVD?tab=readme-ov-file)
 - [Jihao Liu](https://jihaoliu.org/index.html)
 - [Jie Liu](http://www.jliumath.com/miscellaneou_en.html)
@@ -169,7 +169,7 @@ Vakil先生のホームページ. 世界の研究集会の情報が載ってい�
 
 ## 日本のセミナー情報
 - [大阪大学数学教室セミナー予定表](http://www4.math.sci.osaka-u.ac.jp/sembbs2/announce.cgi) 過去のセミナーの履歴は[このページ](http://www.math.sci.osaka-u.ac.jp/seminar/)の"セミナー案内履歴"からみることができます.
-- [大阪公立大学セミナー一覧](https://www.omu.ac.jp/orp/ocami/activities/seminars/)
+<!-- - [大阪公立大学セミナー一覧](https://www.omu.ac.jp/orp/ocami/activities/seminars/) -->
 - [杉本代数セミナー(大阪公立大学)](https://sites.google.com/view/sugimoto-algebra-seminar/home)
 - [京都大学数学教室セミナー一覧](https://www.math.kyoto-u.ac.jp/ja/event/seminar)
 - [RIMSセミナー一覧](https://www.kurims.kyoto-u.ac.jp/ja/seminar-02.html)
@@ -178,7 +178,7 @@ Vakil先生のホームページ. 世界の研究集会の情報が載ってい�
 
 ## 日本の集中講義情報
 - [大阪大学集中講義](http://www.math.sci.osaka-u.ac.jp/seminar/)
-- [大阪公立大学集中講義](https://www.omu.ac.jp/sci/math/education/intensive-courses/)
+<!-- - [大阪公立大学集中講義](https://www.omu.ac.jp/sci/math/education/intensive-courses/) -->
 - [京都大学数学教室集中講義](https://www.math.kyoto-u.ac.jp/ja/event/lecture)
 - [東京大学集中講義](https://www.ms.u-tokyo.ac.jp/kyoumu/jikanwari_shucho.html)
 - [東京都立大学集中講義](https://math.fpark.tmu.ac.jp/curriculum/shuchu23.html)
@@ -187,7 +187,7 @@ Vakil先生のホームページ. 世界の研究集会の情報が載ってい�
 ## 論文関連
 - [ArXiv](https://arxiv.org) 
 みなさんご存知のプレプリント・サーバー. 平日11時くらいにアクセスしAG, CV, DGを見る. 設定すればメールでも通知してくれる.
-- [ArXivへの投稿の仕方について](http://www.math.tsukuba.ac.jp/~tasaki/tool/arxiv.html)
+- [ArXivへの投稿の仕方について](https://info.arxiv.org/help/submit/index.html)
 ArXivへの投稿の仕方を毎回忘れる.
 - [google scholar](https://scholar.google.co.jp)
 論文探すときにお世話になる. 登録しておけば, 自分の分野に関係する論文を教えてくれて, しかも結構当たっている.
@@ -244,10 +244,10 @@ Terence Tao先生のホームページ. Career advice, On writingとか結構い
 東京大学の河東先生のホームページ. [セミナーの準備のしかたについて](https://www.ms.u-tokyo.ac.jp/~yasuyuki/sem.htm)はあまりにも有名である. (私には真似できないが...) また[どうでもよい記事](https://www.ms.u-tokyo.ac.jp/~yasuyuki/misc.htm)というページが面白くとても参考になる.
 2024年に河東先生の本[数学者の思案](https://www.iwanami.co.jp/book/b646698.html)が出版された. 
 - [松尾先生のホームページ](https://www.math.nagoya-u.ac.jp/~shinichiroh/) 名古屋大学 松尾先生のホームページ. 私と松尾先生は(多分)面識はない. ただ[雑記帳](https://www.math.nagoya-u.ac.jp/~shinichiroh/notebook.html)の内容がかなり面白くためになるものが多いのでここに書いた. 
-- [liuxiv](https://jihaoliu.org/liuxiv.html) 2026年現在, arXivは一人１ヶ月2本しか出せない. では人間が検証していない大量のAIが書いた論文をどう出すのか？Jihao Liuさんは自分用のarXiv, liuXivを作りそれを可能にした. 良いか悪いは別として(まあ多分ほとんどの人は悪いと思うけど), この発想は驚くべき発想だと思う.  個人的には電流が走る痺れた発想で思いもつかなかった. ちなみにliuXivのpdfを読んだ際にIPアドレスを書かれるので, 注意してほしい. 多分無断転載されるのを防ぐ抑止力だと思う. ちなみにIwaXivも作った. これは現時点でテスト段階で非公開だが, AI論文やノート, アプリや漫画など岩井が作ったものをまとめるサイトにしたいと思う. 
+- [liuxiv](https://jihaoliu.org/liuxiv.html) 2026年現在, arXivは一人１ヶ月2本しか出せない. では人間が検証していない大量のAIが書いた論文をどう出すのか？Jihao Liuさんは自分用のarXiv, liuXivを作りそれを可能にした. 良いか悪いは別として(まあ多分ほとんどの人は悪いと思うけど), この発想は驚くべき発想だと思う.  個人的には電流が走る痺れた発想で思いもつかなかった. ちなみにliuXivのpdfを読んだ際にIPアドレスを書かれるので, 注意してほしい. 多分無断転載されるのを防ぐ抑止力だと思う. ちなみにIwaXivも作った. これは現時点でテスト段階で非公開だが, AI論文やノート, アプリや漫画など岩井が作ったものをまとめるサイトにしたいと思う. （追記：[IwaXiv](https://masataka123.github.io/IwaXiv/)は現在公開中です.）
 
 ## その他の役に立つ情報
-- [志学数学 -研究の諸段階 発表の工夫-](https://www.amazon.co.jp/志学数学-研究の諸段階-発表の工夫-シュプリンガー数学クラブ-伊原/dp/4621061593) 伊原康隆先生の本. 数学を志すならば読んでほしい. 良い本なのでここでも勧めることにした. 東大の河東先生の[書評](https://mathsoc.jp/publication/tushin/1004/kawahigashi.pdf)も面白い. 
+- [志学数学 -研究の諸段階 発表の工夫-](https://www.amazon.co.jp/志学数学-研究の諸段階-発表の工夫-シュプリンガー数学クラブ-伊原/dp/4621061593) 伊原康隆先生の本. 数学を志すならば読んでほしい. 良い本なのでここでも勧めることにした. 東大の河東先生の[書評](https://www.mathsoc.jp/publication/tushin/1004/kawahigashi.pdf)も面白い.
 - [JREC-IN](https://jrecin.jst.go.jp/seek/SeekTop) [日本数学会公募情報](https://www.mathsoc.jp/office/kobo/)
 お仕事探しにお世話になる. あとは各種メーリス(代数幾何・幾何学・函数論などなど)で出てくる公募情報を常に見る必要がある. 
 - [Springer Link](https://link.springer.com)

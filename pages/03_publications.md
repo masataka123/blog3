@@ -31,6 +31,8 @@ title: 論文・プレプリント
 
 - Tomoyuki Hisamoto, Masataka Iwai 'The Miyaoka-Yau inequality and the delta invariant for Fano varieties II -soliton case-' [arXiv](https://arxiv.org/abs/2610.38137)
 
+- Masataka Iwai 'An exposition of Kobayashi’s canonical ampleness conjecture' [arXiv](https://arxiv.org/abs/2611.35597)
+
 
 # **報告集**
 1. '相対的な設定での藤田予想について' 第24回代数学若手研究会報告集 [PDF](https://masataka123.github.io/blog3/pdf/2019_02_18_hokoku.pdf)

@@ -11,7 +11,7 @@
 
 口で説明するより漫画にしたほうがわかりやすい. 漫画にした.
 
-![](https://masataka123.github.io/blog3/sub6/AI_stand/Iwai_AI.jpeg)
+[![数学漫画 特別号「AIと数学をする日々　岩井の研究ノート」（クリックで原寸表示）](Iwai_AI_2.png)](Iwai_AI_2.png)
 
 ## なぜAIを使うのか？
 

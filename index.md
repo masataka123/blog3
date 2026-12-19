@@ -11,7 +11,8 @@ section: home
 
 - 2027年2月6日から10日に大阪大学で大阪公立大学の松澤陽介先生・名古屋大学の若月駿先生と[AI for Math at Osaka](https://sites.google.com/view/ai-for-math-at-osaka/home)を開催します. 実験的な試みでAIと数学という新しい数学の研究方法を模索したいと考えております. 皆様のご参加お待ちしております. 
 - 2027年2月11日から13日に大阪大学で京都大学の藤野修先生と[Workshop on Algebraic Geometry, Complex Geometry, and Several Complex Variables in Osaka 2027](https://masataka123.github.io/AGCGSCV_Osaka_2027/)を開催します. 皆様のご参加お待ちしております. 
-- 2027年3月22日から26日にUCLAで開かれる [Japan–California Algebraic Geometry Meeting](https://www.math.ucla.edu/~jmoraga/Japan-California-AG-Meeting)で講演します. 
+- 2027年3月22日から26日にUCLAで開かれる [Japan–California Algebraic Geometry Meeting](https://www.math.ucla.edu/~jmoraga/JapanCalifornia2027)で講演します.
+- 2027年10月18日から20日に広島市のJMSアステールプラザで, 高山茂晴先生の還暦を記念した研究集会「[標準束の複素幾何](https://sites.google.com/view/cplxbdle/)」を開催します.
 - 7月にあげた論文を二つに分け, 結果を改良しました. [I -klt Fano case-](https://arxiv.org/abs/2607.25181), [II -soliton case-](https://arxiv.org/abs/2610.38137) 二つとも名古屋大学の久本 智之先生との共同研究です. 
 
 ## **その他のニュース**

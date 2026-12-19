@@ -5,6 +5,10 @@ permalink: /works/
 title: 制作物一覧
 ---
 
+## [IwaXiv](https://masataka123.github.io/IwaXiv/)
+
+岩井のノート・サーベイ, アプリ, 漫画, 数学パズルなどを公開日順にまとめた個人アーカイブです.
+
 ## 論文解説
 
 - [Geometry Paper Digest](https://masataka123.github.io/geometry-paper-digest/)　[紹介](/blog3/#geometry-paper-digest)

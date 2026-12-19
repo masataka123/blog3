@@ -5,12 +5,10 @@ permalink: /sub3/
 title: 講演・集会
 ---
 # **出張予定**
-- 2026年11月5日に名古屋大学幾何学セミナーで講演します. 
-- 2026年11月25日から27日に[第３２回複素幾何シンポジウム(金沢) 2026](https://u-lab.my-pharm.ac.jp/~noda/cnf/kanazawa32.html)に参加します. 
-- 2026年12月11日から13日に静岡で開かれる[多変数関数論冬セミナー](https://takahiro-ina.github.io/2026scvwinter/)に参加します. 
 - 2027年2月6日から10日に大阪大学で大阪公立大学の松澤陽介先生と[AI for Math at Osaka](https://sites.google.com/view/ai-for-math-at-osaka/home)を開催します. 
 - 2027年2月11日から13日に大阪大学で京都大学の藤野修先生と[Workshop on Algebraic Geometry, Complex Geometry, and Several Complex Variables in Osaka 2027](https://masataka123.github.io/AGCGSCV_Osaka_2027/)を開催します. 
-- 2027年3月22日から26日にUCLAで開かれる [Japan–California Algebraic Geometry Meeting](https://www.math.ucla.edu/~jmoraga/Japan-California-AG-Meeting)で講演します. 
+- 2027年3月22日から26日にUCLAで開かれる [Japan–California Algebraic Geometry Meeting](https://www.math.ucla.edu/~jmoraga/JapanCalifornia2027)で講演します.
+- 2027年10月18日から20日に広島市のJMSアステールプラザで, 高山茂晴先生の還暦を記念した研究集会「[標準束の複素幾何](https://sites.google.com/view/cplxbdle/)」を開催します.
 
 
 
@@ -27,7 +25,7 @@ title: 講演・集会
 28. 'On minimal projective manifolds with vanishing second Chern classes', [2023 Pacific Rim Complex & Symplectic Geometry Conference](https://2023prcsg.casconf.cn/page/1625378116333604865), SIENA NARADA GRAND HOTEL(Qingtian Country, Lishui City, Zhenjiang Province),  2023年7月24-28日. [PDF](https://masataka123.github.io/blog3/pdf/2023_07_26_PacificRim.pdf)
 29. 'Positivity of tangent sheaves of projective klt varieties' [第29回複素幾何シンポジウム](https://u-lab.my-pharm.ac.jp/~noda/cnf/kanazawa29.html), 石川県政記念 しいのき迎賓館, 2023年12月4-8日. [PDF](https://masataka123.github.io/blog3/pdf/2023_12_05_29thSymposium_CG.pdf)
 30. 'Positivity of tangent sheaves of projective klt varieties' [Young Perspectives on Algebraic Geometry](http://www.jliumath.com/conferences/2023PAG.html), Academy of Mathematics and Systems Science, Chinese Academy of Sciences. 2023年12月9-11日.
-31. ''Complex projective manifolds satisfying Miyaoka's equality' [SCV, CR geometry and Dynamics](https://math.univ-cotedazur.fr/~stolo/conf/SCVCRDyn24.html), RIMS. 2024年11月25--29日.
+31. ''Complex projective manifolds satisfying Miyaoka's equality' [SCV, CR geometry and Dynamics](https://www.kurims.kyoto-u.ac.jp/kyoten/ja/files/kyodo_report_2024.pdf#page=176), RIMS. 2024年11月25--29日.
 32. "Condensed sets and topological spaces (ショルツのレクチャーノート2章Appendixの解説) [Condensed mathematicsワークショップ](https://sites.google.com/view/condmathomu/home) 大阪公立大学. 2025年2月17--21日.  [原稿](https://masataka123.github.io/blog3/pdf/2025_02_18_Condensed_Mathmatics_talk.pdf)
 33. "チャーン類の不等式と構造定理", [日本数学会2025年度年会](https://www.mathsoc.jp/activity/meeting/waseda25mar/index.html)函数論分科会特別講演, 早稲田大学, 2025年3月19日 [アブストラクト](https://masataka123.github.io/blog3/pdf/2025_01_日本数学会_homepage.pdf)
 34. "Inequalities for the second Chern class and structure theorems" [Workshop on Fano Varieties](https://bicmr.pku.edu.cn/content/show/17-3569.html), 北京大学, 2025年6月26日. 
@@ -52,7 +50,7 @@ title: 講演・集会
 12. 'Projective manifolds with pseudo-effective tangent bundles' 第62回函数論シンポジウム, 大同大学, 2019年11月 [PDF](https://masataka123.github.io/blog3/pdf/2019_11_02.pdf)
 13. 'Bauer-Pignatelli「Rigid but not infinitesimally rigid compact complex manifolds」の解説' Kodaira's Theory on Complex Manifolds and its Development, 大阪市立大学, 2019年12月 [手書きPDF](https://masataka123.github.io/blog3/pdf/2019_12_09_Bauer.pdf)
 14. ”葉層の代数幾何学” 複素代数多様体上の直線束と多重劣調和関数, 東北大学, 2020 年2月.[手書きPDF](https://masataka123.github.io/blog3/pdf/2020_02_19_foliation.pdf)
-[LazicのレクチャーノートのLink](https://www.math.uni-sb.de/ag/lazic/teach/foliation.pdf)
+<!-- [LazicのレクチャーノートのLink](https://www.math.uni-sb.de/ag/lazic/teach/foliation.pdf) -->
 15. ' 相対的反標準因子のasymptotic base lociについて' 日本数学会2020年度秋季総合分科会 函数論分科会, オンライン開催, 2020年9月 [PDF](https://masataka123.github.io/blog3/pdf/2020_09_22_P.pdf) [slide](https://masataka123.github.io/blog3/pdf/2020_09_22.pdf) 
 16. '相対的反標準因子のasymptotic base lociについて' (Einglish titile: On asymptotic base loci of relative anti-canonical divisors), 多変数関数論冬セミナー, オンライン開催, 2020年12月[slide](https://masataka123.github.io/blog3/pdf/2020_12_17.pdf)
 17. 'On projective manifolds whose tangent bundles contain positive subbundles', Grauert理論と最近の複素幾何, オンライン開催, 2021年2月 [slide](https://masataka123.github.io/blog3/pdf/2021_02_06.pdf)
@@ -77,6 +75,7 @@ title: 講演・集会
 15. "Inequalities for the second Chern class -Miyaoka-Yau inequality and Miyaoka's inequality-" [代数幾何学セミナー](http://www4.math.sci.osaka-u.ac.jp/sembbs2/announce.cgi) 大阪大学, 2025年12月8日.
 16. "Chern類の不等式と構造定理 “宮岡-Yau不等式と宮岡の不等式” 東北大学談話会, 東北大学, 2026年5月25日
 17. "The Miyaoka-Yau inequality and the delta invariant for Fano varieties " [Birational Geometry Seminar 2026](https://www.math.ucla.edu/~jmoraga/BGS2026), online (UCLA), 2026年9月25日
+18. "Fano多様体のMiyaoka–Yau不等式 -delta不変量とKähler-Ricci soliton-" 名古屋大学幾何学セミナー, 名古屋大学, 2026年11月5日.
 
 ### **2018年4月から2022年3月まで**
 1.  'Vanishing theorems of vector bundles with singular Hermitian metrics' 幾何学セミナー, 名古屋大学 大学院多元数理科学研究科,  2018年5月 [slide](https://masataka123.github.io/blog3/pdf/2018_05_29.pdf)
@@ -107,10 +106,11 @@ title: 講演・集会
 15. "CR多様体の勉強会" 大阪公立大学. 2026年9月12--13日. (九州大学 日下部佑太氏, 大阪大学 鈴木良明氏, 東京大学 松本周也氏, 大阪公立大学 村上 怜氏 との共同主催) [Link](https://masataka123.github.io/CR_manifold_2026/) 
 16. "AI for Math at Osaka" 大阪大学 2027年2月6--10日 (大阪公立大学 松澤陽介氏, 名古屋大学 若月駿氏との共同主催) [Link](https://sites.google.com/view/ai-for-math-at-osaka/home)
 17. "Workshop on Algebraic Geometry, Complex Geometry, and Several Complex Variables in Osaka 2027" 大阪大学 2027年2月11--13日 (京都大学 藤野修氏との共同主催) [Link](https://masataka123.github.io/AGCGSCV_Osaka_2027/) 
+18. "標準束の複素幾何" JMSアステールプラザ（広島市）, 2027年10月18--20日. (稲山氏, 井上氏, 小池氏, 野村氏, 久本氏, 細野氏, 松村氏, 渡邉氏との共同主催) [Link](https://sites.google.com/view/cplxbdle/)
 
 
 ## **学内・学外セミナー**
-1. 大阪大学幾何セミナー世話人, 大阪大学, 2023--2024年度  [2023年度](http://www4.math.sci.osaka-u.ac.jp/sembbs2/rirekiThisY.cgi) [2024年度](http://www4.math.sci.osaka-u.ac.jp/sembbs2/rireki.cgi?Y=2024)
+1. 大阪大学幾何セミナー世話人, 大阪大学, 2023--2024年度  [2023年度](http://www4.math.sci.osaka-u.ac.jp/sembbs2/rireki.cgi?Y=2023) [2024年度](http://www4.math.sci.osaka-u.ac.jp/sembbs2/rireki.cgi?Y=2024)
 2. 大阪大学幾何セミナー世話人, 大阪大学, 2025年度 (大阪大学 濱中翔太氏, 大阪大学 松本佳彦氏との共同主催) [2025年度](http://www4.math.sci.osaka-u.ac.jp/sembbs2/rireki.cgi?Y=2025)
 3. 大阪大学幾何セミナー世話人, 大阪大学, 2026年度 (大阪大学 田代賢志郎氏, 大阪大学 松本佳彦氏との共同主催) [2026年度](http://www4.math.sci.osaka-u.ac.jp/sembbs2/rireki.cgi?Y=2026)
 

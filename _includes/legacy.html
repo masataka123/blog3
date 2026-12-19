@@ -3,13 +3,13 @@
 // 分割前の見出しへのブックマークを引き継ぐ。既存の同名見出しは他ページに残す。
 (() => {
   {% if page.section == 'home' %}
-  const target = "sub1/";
-  const moved = ["access", "アクセスランチマップ"];
+  const moved = ["access", "アクセスランチマップ", "iwaxiv"];
+  const destination = id => id === "iwaxiv" ? "works/" : "sub1/";
   {% elsif page.section == 'publications' %}
-  const target = "../notes/";
+  const destination = () => "../notes/";
   const moved = ["ノート", "chatgptが書いたノート"];
   {% else %}
-  const target = "../others/";
+  const destination = () => "../others/";
   const moved = ["その他", "aiまとめ", "写真", "競技プログラミング", "プログラミング",
                  "別表神社のマイマップ", "このホームページについて", "名言集", "年齢の求め方"];
   {% endif %}
@@ -22,7 +22,7 @@
     }
     if (!moved.includes(id)) return;
     const file = location.protocol === "file:" ? "index.html" : "";
-    location.replace(target + file + location.search + "#" + encodeURIComponent(id));
+    location.replace(destination(id) + file + location.search + "#" + encodeURIComponent(id));
   }
   followOldLink();
   window.addEventListener("hashchange", followOldLink);
