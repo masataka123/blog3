@@ -16,6 +16,14 @@ title: 研究内容・研究室紹介
 
 大阪大学の[スタッフのページ](http://www.math.sci.osaka-u.ac.jp/staff/iwai.html)にも詳しく書きました.
 
+# **漫画で見る岩井の研究**
+
+岩井の研究内容を漫画にしてみました.
+
+[![数学漫画 特別号「岩井さんは何を研究しているの？」全8コマ](/blog3/picture/comics/Iwai_Research.png){: width="2480" height="3508" }](/blog3/picture/comics/Iwai_Research.png)
+
+[漫画を拡大して読む](/blog3/picture/comics/Iwai_Research.png)
+
 # **研究内容(詳しい版)**
 
 研究内容・教科書一覧・お役立ち情報をまとめました.
