@@ -136,3 +136,15 @@ summary { cursor: pointer }
   #markdown ul, #markdown ol { padding-left: 1.25em }
   .end { gap: .5em 1em }
 }
+.toolbar .language { color: var(--wine) }
+.language-only { color: var(--muted); white-space: nowrap; font-size: .88em }
+@media (max-width: 410px) {
+  .tools { gap: .68em }
+  .signature { letter-spacing: 0 }
+}
+@media (max-width: 359px) {
+  .signature { display: none }
+  .tools { margin-inline: auto; gap: 1.1em }
+}
+/* 旧原稿でコメントとして使われている空のリンクはフォーカス対象から除く。 */
+#markdown a[href]:empty { display: none }

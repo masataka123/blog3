@@ -1,0 +1,21 @@
+{% comment %}日英で対応が確認できた記事だけを登録する。確率テスト（2_door）は両サイトとも日本語。{% endcomment %}
+{%- assign paired_articles = '1_Alps 3_circle 4_game 5_Kontsevich 6_matrix 7_chess1 8_chess2 9_100prisoner 10_prisoner2 11_dobble 12_tile1 13_tile2 14_line_and_point 15_111 16_Zagier 17_lightsout 18_3utilities 19_1+sqrt2 20_yuubin conway sort picture_room picture_room_2 picture_room_3' | split: ' ' -%}
+{%- assign alternate = nil -%}
+{%- case page.section -%}
+  {%- when 'profile', 'research', 'publications', 'talks', 'notes', 'works', 'links', 'others' -%}
+    {%- assign alternate = page.url -%}
+  {%- when 'lectures' -%}
+    {%- assign alternate = '/teaching/' -%}
+  {%- when 'puzzles' -%}
+    {%- assign alternate = '/sub4/' -%}
+  {%- else -%}
+    {%- assign parts = page.url | split: '/' -%}
+    {%- if parts.size == 3 and parts[1] == 'sub6' and paired_articles contains parts[2] -%}
+      {%- assign alternate = '/sub4/' | append: parts[2] | append: '/' -%}
+    {%- endif -%}
+{%- endcase -%}
+{%- if alternate -%}
+  <a class="language" lang="en" hreflang="en" href="/blog3_e{{ alternate }}">English</a>
+{%- else -%}
+  <span class="language-only" lang="ja">日本語のみ</span>
+{%- endif -%}

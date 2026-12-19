@@ -21,6 +21,7 @@
   <header class="toolbar{% if section == 'home' %} over-intro{% endif %}">
     {% unless section == 'home' %}<a class="signature" href="{{ '/' | relative_url }}">岩井雅崇</a>{% endunless %}
     <div class="tools">
+      {% unless section == 'home' %}{% include language.html %}{% endunless %}
       <a id="toc-link" href="#toc" hidden>目次</a>
       <details id="menu">
         <summary><span class="bars" aria-hidden="true"></span>メニュー</summary>
@@ -36,7 +37,7 @@
             <a href="{{ '/' | relative_url }}#news">ニュース</a>
             <a href="{{ '/' | relative_url }}#seminar">セミナーを志望される方</a>
             <a href="{{ '/sub1/' | relative_url }}#access">アクセス・ランチマップ</a>
-            <a lang="en" href="https://masataka123.github.io/blog3_e/">English Version</a>
+            {% if section == 'home' %}<a lang="en" href="/blog3_e/">English Version</a>{% endif %}
           </div>
         </div>
       </details>
@@ -46,6 +47,7 @@
 
   {% assign body = content | strip
     | replace: 'href="https://masataka123.github.io/blog3/', 'href="/blog3/'
+    | replace: 'href="https://masataka123.github.io/blog3_e/', 'href="/blog3_e/'
     | replace: 'src="https://masataka123.github.io/blog3/', 'src="/blog3/' %}
   <main id="content">
     {% if section == 'home' %}
