@@ -1,8 +1,11 @@
-{% if page.section == 'publications' or page.section == 'puzzles' %}
+{% if page.section == 'publications' or page.section == 'puzzles' or page.section == 'home' %}
 <script>
 // 分割前の見出しへのブックマークを引き継ぐ。既存の同名見出しは他ページに残す。
 (() => {
-  {% if page.section == 'publications' %}
+  {% if page.section == 'home' %}
+  const target = "sub1/";
+  const moved = ["access", "アクセスランチマップ"];
+  {% elsif page.section == 'publications' %}
   const target = "../notes/";
   const moved = ["ノート", "chatgptが書いたノート"];
   {% else %}

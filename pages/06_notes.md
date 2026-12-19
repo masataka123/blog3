@@ -5,11 +5,13 @@ permalink: /notes/
 title: ノート
 ---
 # **ノート**
+
+# **岩井が書いたノート**
 勉強したことなどをまとめた自分用のノートです. 自分用ですがホームページにおいていると便利なのであげることにしました.
 間違っている可能性は大いにあるので注意してください. (岩井の写し間違いや勘違いが多くあると思います.)
 [Google Drive](https://drive.google.com/drive/folders/1zVY2KFeFIUPRmdwu5I1HHey6r1IstPLC?usp=sharing)にもあります. 
 
-- [教科書一覧](https://masataka123.github.io/blog3/pdf/20251001_masterguide/master_guide_20251001_C2.pdf)
+- [学部4年以上の教科書一覧](https://masataka123.github.io/blog3/pdf/20251001_masterguide/master_guide_20251001_C2.pdf)
 
 私に近い分野や気になる分野の教科書をリストアップしました. 随時更新中です. 
 
@@ -56,7 +58,7 @@ title: ノート
 
 [2026年度秋冬学期 大阪大学 幾何学5](https://masataka123.github.io/2026_winter_Riemann_surface/)の授業のノート. 今回はchatGPTにほとんど書いてもらった. ある程度書いてもらってチェックしてわかりやすい説明を入れてもらった. 意外とチェックに時間がかかっている. 
 
-# **chatGPTが書いたノート**
+# **ChatGPTが書いたノート**
 呑んだ勢いでchatGPTに修士論文を26本書いてもらいました. あってるか知らないので注意するしてください. 
 
 数学の単語をいれてchatGPTにプロンプトを作ってもらい, それを用いてchatGPT 6 Astra をUltraで1時間ほど回したものです. なお私はRCDや仮想結び目の定義を知りません. 

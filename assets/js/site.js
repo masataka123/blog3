@@ -42,6 +42,17 @@
     list.append(item);
   }
   box.append(list);
+  // 研究と研究室紹介の入口をまとめても、学生が目次から直接 PDF を開けるようにする。
+  if (section === 'research') {
+    const guide = [...document.querySelectorAll('#markdown a[href$=".pdf"]')]
+      .find(a => a.textContent.trim() === '研究室紹介');
+    if (guide) {
+      const guideLink = guide.cloneNode(true);
+      guideLink.className = 'related';
+      guideLink.append('（PDF）');
+      box.append(guideLink);
+    }
+  }
   if (related[section]) {
     const url = new URL(related[section], location.href);
     const target = [...document.querySelectorAll('#site-menu a')].find(a =>

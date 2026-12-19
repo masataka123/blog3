@@ -2,7 +2,7 @@
 layout: default
 section: research
 permalink: /sub0/
-title: 研究内容
+title: 研究内容・研究室紹介
 ---
 # **研究内容(簡易版)**
 
@@ -26,7 +26,7 @@ title: 研究内容
 上はかなり長いんで, 三つに分けました
 
 1. [研究内容](https://masataka123.github.io/blog3/pdf/20251001_masterguide/master_guide_20251001_C1.pdf)
-2. [教科書一覧](https://masataka123.github.io/blog3/pdf/20251001_masterguide/master_guide_20251001_C2.pdf)
+2. [学部4年以上の教科書一覧](https://masataka123.github.io/blog3/pdf/20251001_masterguide/master_guide_20251001_C2.pdf)
 3. [お役立ち情報](https://masataka123.github.io/blog3/pdf/20251001_masterguide/master_guide_20251001_C3.pdf)
 
 2の教科書一覧は私の周りの分野の教科書をまとめました. これはめちゃくちゃ頑張りました.

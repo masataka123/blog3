@@ -26,12 +26,15 @@
         <div class="menu-sheet">
           <nav id="site-menu" aria-label="サイト内の案内">
             {% capture tree_links %}{% include menu.md %}{% endcapture %}
-            {{ tree_links | markdownify | replace: ' id="', ' data-id="' }}
+            {% assign menu_html = tree_links | markdownify | replace: ' id="', ' data-id="'
+              | replace: 'の教科書一覧', 'の<wbr>教科書一覧' %}
+            {{ menu_html }}
           </nav>
           <div class="menu-foot">
             <a href="{{ '/' | relative_url }}">ホーム</a>
             <a href="{{ '/' | relative_url }}#news">ニュース</a>
             <a href="{{ '/' | relative_url }}#seminar">セミナーを志望される方</a>
+            <a href="{{ '/sub1/' | relative_url }}#access">アクセス・ランチマップ</a>
             <a lang="en" href="https://masataka123.github.io/blog3_e/">English Version</a>
           </div>
         </div>
@@ -69,9 +72,13 @@
         | replace: 'href="/blog3/sub2/">chatGPTが書いたノート', 'href="/blog3/notes/#chatgptが書いたノート">chatGPTが書いたノート'
         | replace: '<h2 id="集会論文のニュース">', '<h2 id="集会論文のニュース"><span id="news"></span>'
         | replace: '<h2 id="岩井のところでセミナーを志望される方">', '<h2 id="岩井のところでセミナーを志望される方"><span id="seminar"></span>'
-        | replace: '<h2 id="基本的な情報">', '<h2 id="基本的な情報"><span id="contact"></span>'
-        | replace: '<h2 id="アクセスランチマップ">', '<h2 id="アクセスランチマップ"><span id="access"></span>' %}
+        | replace: '<h2 id="基本的な情報">', '<h2 id="基本的な情報"><span id="contact"></span>' %}
     {% else %}
+      {% if section == 'profile' %}
+        {% assign body = body | replace: '<h2 id="アクセスランチマップ">', '<h2 id="アクセスランチマップ"><span id="access"></span>' %}
+      {% elsif section == 'others' %}
+        {% assign body = body | replace: '<h2 id="岩井のaiまとめ">', '<h2 id="岩井のaiまとめ"><span id="aiまとめ"></span>' %}
+      {% endif %}
       {% if section == 'profile' or section == 'others' or section == 'notes' or section == 'puzzles' or section == 'article' %}
         {% assign start = body | slice: 0, 3 %}
         {% if start == '<h1' %}

@@ -19,21 +19,21 @@ section: home
 - 10月7日にOpen AIが発表したOpenAI Research Catalog の論文を真面目に概説する[OpenAI Math Digest](https://masataka123.github.io/OpenAI-Math-Digest/ja/)を作りました. なお適当に解説する[漫画版](https://masataka123.github.io/OpenAI-Math-Digest/comics/)も作りました. 
 - [chatGPTが書いたノート](https://masataka123.github.io/blog3/sub2/)を追加しました. 呑んだ勢いでchatGPTに修士論文を26本書いてもらいました. びっくりするのでご覧ください. 
 - 岩井が気になる論文をまとめる[Geometry Paper Digest](https://masataka123.github.io/geometry-paper-digest/)を作りました. 
-- [IwaXiv](https://masataka123.github.io/IwaXiv/)を作りました. 今までのノート, 漫画, 制作物などをここにまとめたいと思います. 
 
 ## **OpenAI Math Digest**
  10月7日にOpen AIが発表したOpenAI Research Catalog の論文を真面目に概説する[OpenAI Math Digest](https://masataka123.github.io/OpenAI-Math-Digest/ja/)を作りました. 
  AIが書いた論文はAIに解説してもらった方が良いと思ったので, 解説は全てAIが書いています. 
  論文のつながりやどうやって証明したかの雰囲気を味わいたい人は参考にしてください. 
- 
+
+## **OpenAI Math Digest 漫画版**
+
  なお適当に解説する[漫画版](https://masataka123.github.io/OpenAI-Math-Digest/comics/)も作りました. 
 こっちは適当です. 暇つぶしに読んでください. 
 
+- [フォリオの設定資料集](https://masataka123.github.io/OpenAI-Math-Digest/ja/folio/)
+
 ## **Geometry Paper Digest**
 岩井が気になる論文をまとめる[Geometry Paper Digest](https://masataka123.github.io/geometry-paper-digest/)を作りました. 代数幾何学・複素幾何学・多変数複素解析をカバーしてます. 大阪公立大学の松澤陽介さんに深く感謝いたします. 
-
-## **IwaXiv**
-このホームページに掲載されている制作物が多くなってきたので, 今までのノート, 漫画, アプリなどを[IwaXiv](https://masataka123.github.io/IwaXiv/)にまとめたいと思います. Jihao Liu氏の[LiuXiv](https://jihaoliu.org/liuxiv.html)を手本に作成しました. LiuXiv自体は賛否があるものの, 自分用のArXivを作るというアイデアには「なるほど, それはかなり素晴らしいな」となった. 
 
 ## **岩井のところでセミナーを志望される方**
 
@@ -54,6 +54,7 @@ section: home
 - 住所: 〒560-0043　大阪府豊中市待兼山町１-１
 - 部屋番号: 大阪大学 豊中キャンパス 理学部本館 B-401
 - 身分: 准教授
+- [アクセス・ランチマップ](/blog3/sub1/#access)
 
 ![](https://masataka123.github.io/blog3/picture/7.jpeg)
 
@@ -66,18 +67,3 @@ section: home
 - [ORCiD](https://orcid.org/0000-0002-0273-0360)
 - [Research Map](https://researchmap.jp/Masataka_iwai)
 - 所属学会: 日本数学会 (会員番号: 11981)
-
-## **アクセス・ランチマップ**
-大阪大学 豊中キャンパス 理学部・南部ホールへのアクセスやランチマップをまとめました. 
-全て英語で書いたので, 阪大で国際研究集会する時にお使いください. 
-
-- [理学研究科・理学部へのアクセス(柴原阪大前から)](https://masataka123.github.io/blog3/pdf/20251005_access/access_science_shibahara_en.pdf)
-- [理学研究科・理学部へのアクセス(石橋阪大前から)](https://masataka123.github.io/blog3/pdf/20251005_access/access_science_ishibashi_en.pdf)
-- [南部ホールへのアクセス(柴原阪大前から)](https://masataka123.github.io/blog3/pdf/20251005_access/access_nambu_shibahara_en.pdf)
-- [南部ホールへのアクセス(石橋阪大前から)](https://masataka123.github.io/blog3/pdf/20251005_access/access_nambu_ishibashi_en.pdf)
-- [ランチマップ(南部ホール版 PDF)](https://masataka123.github.io/blog3/pdf/20251005_access/lunch_map.pdf)
-- [ランチマップ(E404教室版 PDF)](https://masataka123.github.io/blog3/pdf/20251005_access/lunch_map_E404.pdf)
-- [ランチマップ(Google mymap)](https://www.google.com/maps/d/edit?mid=1B7egM_vT4mLeZgtXCt88ys5hColf05I&usp=sharing)
-
-ランチマップのPDFはホームが南部ホールかE404教室かで微妙に表記が違います. 
-

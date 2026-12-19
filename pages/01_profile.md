@@ -56,3 +56,18 @@ title: プロフィール
 ### **競技プログラミング**
 - 2019年1月19日 DISCO presents ディスカバリーチャンネル コードコンテスト2019 本戦に参加
 - 2019年2月17日 日経新聞社主催 全国統一プログラミング王決定戦決勝大会の本戦に参加
+
+## **アクセス・ランチマップ**
+大阪大学 豊中キャンパス 理学部・南部ホールへのアクセスやランチマップをまとめました. 
+全て英語で書いたので, 阪大で国際研究集会する時にお使いください. 
+
+- [理学研究科・理学部へのアクセス(柴原阪大前から)](https://masataka123.github.io/blog3/pdf/20251005_access/access_science_shibahara_en.pdf)
+- [理学研究科・理学部へのアクセス(石橋阪大前から)](https://masataka123.github.io/blog3/pdf/20251005_access/access_science_ishibashi_en.pdf)
+- [南部ホールへのアクセス(柴原阪大前から)](https://masataka123.github.io/blog3/pdf/20251005_access/access_nambu_shibahara_en.pdf)
+- [南部ホールへのアクセス(石橋阪大前から)](https://masataka123.github.io/blog3/pdf/20251005_access/access_nambu_ishibashi_en.pdf)
+- [ランチマップ(南部ホール版 PDF)](https://masataka123.github.io/blog3/pdf/20251005_access/lunch_map.pdf)
+- [ランチマップ(E404教室版 PDF)](https://masataka123.github.io/blog3/pdf/20251005_access/lunch_map_E404.pdf)
+- [ランチマップ(Google mymap)](https://www.google.com/maps/d/edit?mid=1B7egM_vT4mLeZgtXCt88ys5hColf05I&usp=sharing)
+
+ランチマップのPDFはホームが南部ホールかE404教室かで微妙に表記が違います. 
+

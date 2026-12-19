@@ -10,8 +10,7 @@
   <button type="button" class="tree-change" hidden><span aria-hidden="true">↻</span> 住人を交代</button>
   <span class="tree-announcement" aria-live="polite" aria-atomic="true"></span>
   {% comment %}スマホ用のリンク集は、JavaScript が無効な環境でも表示する。{% endcomment %}
-  {% capture home_links %}{% include menu.md %}{% endcapture %}
-  {% assign branches = home_links | markdownify | replace: ' id="', ' data-id="' | split: '<h2' %}
+  {% assign branches = menu_html | split: '<h2' %}
   <div class="tree-list">
     {% for branch in branches offset:1 %}
       <section><h2{{ branch }}</section>

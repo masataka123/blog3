@@ -10,14 +10,9 @@ title: 制作物一覧
 - [Geometry Paper Digest](https://masataka123.github.io/geometry-paper-digest/)　[紹介](/blog3/#geometry-paper-digest)
 - [OpenAI Math Digest](https://masataka123.github.io/OpenAI-Math-Digest/ja/)　[紹介](/blog3/#openai-math-digest)
 
-## 漫画・設定資料集
+## 漫画
 
-- [OpenAI Math Digest 漫画版](https://masataka123.github.io/OpenAI-Math-Digest/comics/)
-- [フォリオの設定資料集](https://masataka123.github.io/OpenAI-Math-Digest/ja/folio/)
-
-## アーカイブ
-
-- [IwaXiv](https://masataka123.github.io/IwaXiv/)　[紹介](/blog3/#iwaxiv)
+- [OpenAI Math Digest 漫画版](https://masataka123.github.io/OpenAI-Math-Digest/comics/)　[紹介](/blog3/#openai-math-digest-漫画版)
 
 ## プログラミング
 
@@ -26,5 +21,4 @@ title: 制作物一覧
 
 ## 地図
 
-- [アクセス・ランチマップ](/blog3/#access)
 - [別表神社のマイマップ](/blog3/others/#別表神社のマイマップ)

@@ -6,7 +6,7 @@ title: その他
 ---
 # **その他**
 
-##  AIまとめ
+## 岩井のAIまとめ
 - [数学とAIまとめと岩井の意見(2026年11月時点)](https://masataka123.github.io/blog3/sub6/AI_stand/)
 
 ## 写真
