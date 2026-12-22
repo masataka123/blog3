@@ -1,0 +1,22 @@
+<dialog id="comic-reader" aria-labelledby="comic-title">
+  <header>
+    <strong id="comic-title" aria-live="polite"></strong>
+    <a id="comic-original" target="_blank" rel="noopener">原寸 ↗</a>
+    <button type="button" id="comic-close" aria-label="閉じる" autofocus>×</button>
+  </header>
+  <div id="comic-view" tabindex="0" role="region" aria-label="漫画の表示領域">
+    <img alt="">
+  </div>
+  <div class="comic-controls">
+    <div id="comic-paging">
+      <button type="button" id="comic-prev" aria-label="前のページ">←</button>
+      <span id="comic-count" aria-live="polite"></span>
+      <button type="button" id="comic-next" aria-label="次のページ">→</button>
+    </div>
+    <div>
+      <button type="button" id="comic-minus" aria-label="縮小">−</button>
+      <button type="button" id="comic-fit">全体</button>
+      <button type="button" id="comic-plus" aria-label="拡大">＋</button>
+    </div>
+  </div>
+</dialog>

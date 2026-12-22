@@ -15,6 +15,10 @@
   <link rel="stylesheet" href="{{ '/assets/css/extras.css' | relative_url }}?v={{ revision }}">
   <script defer src="{{ '/assets/js/site.js' | relative_url }}?v={{ revision }}"></script>
   <script defer src="{{ '/assets/js/extras.js' | relative_url }}?v={{ revision }}"></script>
+  {% if content contains 'class="comic-open"' %}
+    <link rel="stylesheet" href="{{ '/assets/css/comic.css' | relative_url }}?v={{ revision }}">
+    <script defer src="{{ '/assets/js/comic.js' | relative_url }}?v={{ revision }}"></script>
+  {% endif %}
 </head>
 <body id="top" data-section="{{ section }}">
   <a class="skip" href="#markdown">本文へ</a>
@@ -97,6 +101,7 @@
     <nav id="toc" aria-label="このページの目次" hidden></nav>
     <div id="markdown">{{ body }}</div>
   </main>
+  {% if content contains 'class="comic-open"' %}{% include comic.html %}{% endif %}
   <footer class="end">
     <a href="{{ '/' | relative_url }}">岩井雅崇のホームページ</a>
     <a lang="en" href="{{ site.github.repository_url | default: 'https://github.com/masataka123/blog3' }}">View On GitHub</a>

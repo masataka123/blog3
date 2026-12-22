@@ -1,0 +1,44 @@
+#markdown .comic-open { text-align: center; margin: .5em 0 1.6em }
+#markdown a[aria-haspopup="dialog"] img { cursor: zoom-in; margin: 1em auto .5em }
+html:has(#comic-reader[open]) { overflow: hidden }
+#comic-reader {
+  position: fixed;
+  inset: 0;
+  width: 100%; height: 100%; height: 100dvh;
+  max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0;
+  background: #192d29; color: var(--paper);
+  font-size: 16px; line-height: 1.4;
+}
+#comic-reader[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto }
+#comic-reader::backdrop { background: #192d29 }
+#comic-reader header, .comic-controls, .comic-controls > div { display: flex; align-items: center }
+#comic-reader header, .comic-controls {
+  padding: 5px max(10px, env(safe-area-inset-right)) 5px max(10px, env(safe-area-inset-left));
+  background: #103d35; gap: .75em;
+}
+#comic-reader header { border-bottom: 1px solid #ac925e; padding-top: max(5px, env(safe-area-inset-top)) }
+#comic-title { flex: 1; text-wrap: balance; font-size: clamp(14px, 2.6vw, 18px) }
+#comic-original { color: #ffe1a2; white-space: nowrap; padding: .6em 0 }
+#comic-view { overflow: auto; overscroll-behavior: contain; display: flex; align-items: safe center }
+#comic-view img { display: block; flex: none; height: auto; margin: auto; cursor: zoom-in }
+#comic-view img.zoomed { cursor: zoom-out }
+.comic-controls {
+  border-top: 1px solid #ac925e; justify-content: center; gap: clamp(6px, 5vw, 64px);
+  padding-bottom: max(5px, env(safe-area-inset-bottom));
+}
+.comic-controls > div { gap: 4px }
+#comic-reader button {
+  font-size: 22px; line-height: 1;
+  min-width: 44px; min-height: 44px; padding: 0 6px;
+  border: 1px solid #98aca1; border-radius: 7px; background: transparent; cursor: pointer;
+}
+#comic-reader button:disabled { opacity: .36; cursor: default }
+#comic-reader button:enabled:hover { background: #28554c }
+#comic-reader :focus-visible { outline: 2px solid #ffdf9e; outline-offset: -3px }
+#comic-reader #comic-fit { font-size: 15px; white-space: nowrap; min-width: 50px }
+#comic-count { min-width: 3em; text-align: center; font-variant-numeric: tabular-nums }
+@media (max-width: 359px) {
+  .comic-controls { gap: 4px; padding-inline: 2px }
+  .comic-controls > div { gap: 1px }
+}
